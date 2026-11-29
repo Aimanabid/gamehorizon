@@ -4,7 +4,8 @@ import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, Phone, Mail, Sparkles, Trophy, Shield } from "lucide-react";
+import { ArrowRight, Phone, Mail, Sparkles, Trophy, Shield, Play } from "lucide-react";
+import { PLAY_DEVELOPER_URL } from "@/lib/site";
 
 const badges = [
   { icon: Sparkles, text: "Creative Game Studio" },
@@ -282,13 +283,16 @@ export default function HeroSection() {
             <ArrowRight className="w-4 h-4 relative transition-transform group-hover:translate-x-1" />
           </Link>
 
-          <Link
-            href="/services"
+          <a
+            href={PLAY_DEVELOPER_URL}
+            target="_blank"
+            rel="noopener"
             className="group relative inline-flex items-center gap-2 px-7 py-3.5 text-sm font-semibold text-white rounded-xl bg-glass border border-brand-primary/30 hover:border-brand-primary/70 hover:bg-brand-primary/10 transition-all duration-200 w-full sm:w-auto justify-center overflow-hidden"
           >
             <span className="absolute inset-0 bg-shine bg-[length:200%_100%] animate-shimmer opacity-0 group-hover:opacity-60 transition-opacity" />
-            <span className="relative">Explore Services</span>
-          </Link>
+            <Play className="w-4 h-4 relative fill-current" />
+            <span className="relative">Get Our Games on Google Play</span>
+          </a>
         </motion.div>
 
         {/* Quick contact */}
