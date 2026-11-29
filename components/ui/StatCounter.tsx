@@ -16,7 +16,7 @@ export default function StatCounter({
   label,
   duration = 2000,
 }: StatCounterProps) {
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(value);
   const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-80px" });
   const started = useRef(false);

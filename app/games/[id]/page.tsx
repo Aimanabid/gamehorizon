@@ -18,7 +18,7 @@ import VideoPlayer from "@/components/ui/VideoPlayer";
 import { blogPosts } from "@/lib/data/blog";
 import { games, type Game } from "@/lib/data/games";
 import { BASE_URL, faqPageSchema, renderContent, renderInline, videoUploadDate } from "@/lib/richText";
-import { buildMetadata } from "@/lib/seo";
+import { breadcrumbSchema, buildMetadata, organizationRef } from "@/lib/seo";
 
 type Params = { id: string };
 
@@ -103,10 +103,14 @@ export default async function GameDetailPage({
     image: `${BASE_URL}${game.image}`,
     url: `${BASE_URL}/games/${game.id}`,
     datePublished: game.releaseDate,
-    publisher: {
-      "@type": "Organization",
-      name: "PlayGame Horizon (SMC-Private) Limited",
-    },
+    author: organizationRef,
+    publisher: organizationRef,
+    operatingSystem: "Android",
+    applicationCategory: "GameApplication",
+    sameAs: game.storeUrl,
+    ...(game.status === "released" && {
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD", url: game.storeUrl },
+    }),
     ...(game.trailer && {
       video: {
         "@type": "VideoObject",
@@ -123,8 +127,14 @@ export default async function GameDetailPage({
   };
   const faqJsonLd = game.faqs && faqPageSchema(game.faqs);
 
+  const breadcrumbs = breadcrumbSchema([
+    { name: "Games", path: "/games" },
+    { name: game.title, path: `/games/${game.id}` },
+  ]);
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(videoGameSchema) }}

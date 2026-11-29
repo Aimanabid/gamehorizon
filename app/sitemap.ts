@@ -5,7 +5,7 @@ import { blogPosts } from "@/lib/data/blog";
 const BASE_URL = "https://playgamehorizon.com";
 
 // Bump when static pages (about, services, careers, contact) change.
-const STATIC_PAGES_UPDATED = new Date("2026-10-29");
+const STATIC_PAGES_UPDATED = new Date("2026-11-29");
 
 const parseDate = (value?: string) => {
   if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return undefined;
@@ -37,6 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const gamePages = games.map((game) => ({
     url: `${BASE_URL}/games/${game.id}`,
+    images: [`${BASE_URL}${game.image}`],
     changeFrequency: "monthly" as const,
     priority: 0.7,
     lastModified: parseDate(game.releaseDate) ?? STATIC_PAGES_UPDATED,
@@ -44,6 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogPages = blogPosts.map((post) => ({
     url: `${BASE_URL}/blog/${post.id}`,
+    images: [`${BASE_URL}${post.image}`],
     changeFrequency: "monthly" as const,
     priority: 0.6,
     lastModified: new Date(post.date),

@@ -6,7 +6,7 @@ import { ArrowLeft, Calendar, ChevronDown, Clock, ExternalLink } from "lucide-re
 import ImageCarousel from "@/components/ui/ImageCarousel";
 import VideoPlayer from "@/components/ui/VideoPlayer";
 import { blogPosts } from "@/lib/data/blog";
-import { buildMetadata } from "@/lib/seo";
+import { breadcrumbSchema, buildMetadata, organizationRef } from "@/lib/seo";
 import { BASE_URL, faqPageSchema, renderContent, renderInline, videoUploadDate } from "@/lib/richText";
 
 type Params = { id: string };
@@ -40,11 +40,10 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
     description: post.excerpt,
     image: `${BASE_URL}${post.image}`,
     datePublished: post.date,
-    author: { "@type": "Organization", name: post.author },
+    author: { "@type": "Organization", name: post.author, url: BASE_URL },
     publisher: {
-      "@type": "Organization",
-      name: "PlayGame Horizon (SMC-Private) Limited",
-      logo: { "@type": "ImageObject", url: `${BASE_URL}/logo.png` },
+      ...organizationRef,
+      logo: { "@type": "ImageObject", url: `${BASE_URL}/logo-icon.png` },
     },
     mainEntityOfPage: `${BASE_URL}/blog/${post.id}`,
   };
@@ -62,8 +61,14 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
 
   const faqJsonLd = post.faqs && faqPageSchema(post.faqs);
 
+  const breadcrumbs = breadcrumbSchema([
+    { name: "Blog", path: "/blog" },
+    { name: post.title, path: `/blog/${post.id}` },
+  ]);
+
   return (
     <div className="pt-16">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {videoJsonLd && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }} />

@@ -8,6 +8,5 @@ export default function robots(): MetadataRoute.Robots {
       disallow: ["/api/", "/admin/"],
     },
     sitemap: "https://playgamehorizon.com/sitemap.xml",
-    host: "https://playgamehorizon.com",
   };
 }

@@ -88,44 +88,21 @@ function OrbitalRings() {
   );
 }
 
-/* Headline with per-word stagger reveal */
-function AnimatedHeadline() {
-  const line1 = ["Where", "Imagination"];
-  const line2 = ["Meets", "Great", "Games"];
-  const container = {
-    hidden: {},
-    show: { transition: { staggerChildren: 0.08, delayChildren: 0.15 } },
-  };
-  const word = {
-    hidden: { opacity: 0, y: 24, filter: "blur(8px)" },
-    show:   { opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] as const } },
-  };
+/* The H1 carries the brand name and is visible in the server HTML,
+   so it is not delayed by JavaScript. */
+function Headline() {
   return (
-    <motion.h1
-      variants={container}
-      initial="hidden"
-      animate="show"
-      className="font-display font-black text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.05] tracking-tight mb-6"
-    >
-      <span className="block">
-        {line1.map((w, i) => (
-          <motion.span key={i} variants={word} className="inline-block mr-3">
-            {w}
-          </motion.span>
-        ))}
+    <h1 className="font-display font-black mb-6">
+      <span className="block mb-4 text-brand-secondary text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase">
+        PlayGame Horizon — Game Studio in Lahore
       </span>
-      <span className="block">
-        {line2.map((w, i) => (
-          <motion.span
-            key={i}
-            variants={word}
-            className={`inline-block mr-3 ${w === "Great" || w === "Games" ? "text-gradient" : ""}`}
-          >
-            {w}
-          </motion.span>
-        ))}
+      <span className="block animate-rise text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.05] tracking-tight">
+        <span className="block">Where Imagination</span>
+        <span className="block">
+          Meets <span className="text-gradient">Great Games</span>
+        </span>
       </span>
-    </motion.h1>
+    </h1>
   );
 }
 
@@ -226,9 +203,6 @@ export default function HeroSection() {
 
         {/* Hero logo with glow aura */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.85, y: 16 }}
-          animate={{ opacity: 1, scale: 1, y: 0 }}
-          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           className="flex flex-col items-center gap-4 mb-7"
           style={{ perspective: 1000 }}
         >
@@ -274,22 +248,10 @@ export default function HeroSection() {
             </motion.div>
           </motion.div>
 
-          <motion.span
-            initial={{ opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.5, duration: 0.6 }}
-            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-primary/10 border border-brand-primary/30 text-brand-secondary text-xs font-semibold tracking-[0.2em] uppercase backdrop-blur-md"
-          >
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-secondary opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-brand-secondary" />
-            </span>
-            PlayGame Horizon (SMC-Private) Limited
-          </motion.span>
         </motion.div>
 
         {/* Headline */}
-        <AnimatedHeadline />
+        <Headline />
 
         {/* Subtitle */}
         <motion.p

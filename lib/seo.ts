@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 
-const BASE_URL = "https://playgamehorizon.com";
-const SITE_NAME = "PlayGame Horizon";
-const LEGAL_NAME = "PlayGame Horizon (SMC-Private) Limited";
+import { ALTERNATE_NAMES, BASE_URL, LEGAL_NAME, PROFILE_LINKS, SITE_NAME } from "@/lib/site";
+
 const DEFAULT_IMAGE = `${BASE_URL}/og-default.jpg`;
 
 interface SEOConfig {
@@ -47,12 +46,14 @@ export function buildMetadata({
       siteName: SITE_NAME,
       title: fullTitle,
       description,
-      images: [{ url: image, width: 1200, height: 630, alt: fullTitle }],
+      images: [
+        image === DEFAULT_IMAGE
+          ? { url: image, width: 1200, height: 630, alt: fullTitle }
+          : { url: image, alt: fullTitle },
+      ],
     },
     twitter: {
       card: "summary_large_image",
-      site: "@playgamehorizon",
-      creator: "@playgamehorizon",
       title: fullTitle,
       description,
       images: [image],
@@ -65,44 +66,66 @@ export function buildMetadata({
   };
 }
 
+const ORGANIZATION_ID = `${BASE_URL}/#organization`;
+
+export const organizationRef = {
+  "@type": "Organization",
+  "@id": ORGANIZATION_ID,
+  name: SITE_NAME,
+  url: BASE_URL,
+};
+
+export function breadcrumbSchema(trail: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [{ name: "Home", path: "" }, ...trail].map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: `${BASE_URL}${item.path}`,
+    })),
+  };
+}
+
 export const siteStructuredData = {
-  organization: {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: LEGAL_NAME,
-    alternateName: SITE_NAME,
-    url: BASE_URL,
-    logo: `${BASE_URL}/logo.png`,
-    description:
-      "PlayGame Horizon (SMC-Private) Limited is a Lahore-based game development studio crafting polished, player-first games for mobile, PC, and web.",
-    foundingDate: "2024",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Main Bazar, Old Anarkali",
-      addressLocality: "Lahore",
-      addressCountry: "PK",
-    },
-    contactPoint: [
-      {
-        "@type": "ContactPoint",
-        contactType: "customer support",
-        email: "info@playgamehorizon.com",
-        telephone: "+92-335-6507151",
-        availableLanguage: ["English", "Urdu"],
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": ORGANIZATION_ID,
+      name: SITE_NAME,
+      legalName: LEGAL_NAME,
+      alternateName: ALTERNATE_NAMES,
+      url: BASE_URL,
+      logo: { "@type": "ImageObject", url: `${BASE_URL}/logo-icon.png`, width: 512, height: 512 },
+      description:
+        "PlayGame Horizon is a game development studio in Lahore, Pakistan, making Android games and building games for clients.",
+      foundingDate: "2024",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Main Bazar, Old Anarkali",
+        addressLocality: "Lahore",
+        addressCountry: "PK",
       },
-    ],
-    sameAs: [
-      "https://facebook.com/playgamehorizon",
-      "https://instagram.com/playgamehorizon",
-      "https://twitter.com/playgamehorizon",
-      "https://linkedin.com/company/playgamehorizon",
-      "https://youtube.com/@playgamehorizon",
-    ],
-  },
-  website: {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: SITE_NAME,
-    url: BASE_URL,
-  },
+      contactPoint: [
+        {
+          "@type": "ContactPoint",
+          contactType: "customer support",
+          email: "info@playgamehorizon.com",
+          telephone: "+92-335-6507151",
+          availableLanguage: ["English", "Urdu"],
+        },
+      ],
+      sameAs: PROFILE_LINKS.map((p) => p.href),
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${BASE_URL}/#website`,
+      name: SITE_NAME,
+      alternateName: ALTERNATE_NAMES,
+      url: BASE_URL,
+      publisher: { "@id": ORGANIZATION_ID },
+    },
+  ],
 };

@@ -88,13 +88,13 @@ Read the [launch announcement](/blog/dessert-crush) for more, or [download Desse
   },
   {
     id: "football-league-27",
-    title: "Football League 27",
+    title: "Football Penalty Shootout 27",
     genre: "Sports",
     platform: ["Mobile"],
     status: "released",
     description: "Penalty shootouts vs smart AI — climb levels, win tournaments, earn coins!",
     longDescription:
-      "Step up to the spot in Football League 27, the penalty shootout game where every shot and every save decides the match. Take your kick, watch the cinematic replay, then switch sides and defend the goal as the AI strikes back. Climb the league tiers, earn coins and take the trophy. Available on Android.",
+      "Step up to the spot in Football Penalty Shootout 27, the penalty shootout game where every shot and every save decides the match. Take your kick, watch the cinematic replay, then switch sides and defend the goal as the AI strikes back. Climb the league tiers, earn coins and take the trophy. Available on Android.",
     image: "/images/blog/football-league-27/feature-graphic.jpg",
     releaseDate: "2026-11-14",
     trailer: "vlpD_Yt_rSc",
@@ -103,7 +103,7 @@ Read the [launch announcement](/blog/dessert-crush) for more, or [download Desse
     launchPost: "football-league-27",
     content: `## How to play
 
-A match in Football League 27 is a penalty shootout, and you play both halves of it. Each round you take a turn as the striker, then swap gloves and stand in goal while the AI takes its shot. The player with more goals at the end of the shootout wins the match.
+A match in Football Penalty Shootout 27 is a penalty shootout, and you play both halves of it. Each round you take a turn as the striker, then swap gloves and stand in goal while the AI takes its shot. The player with more goals at the end of the shootout wins the match.
 
 - As the striker, swipe to shoot. The direction, length and speed of your swipe decide where the ball goes and how hard it is struck.
 - After a good strike, enjoy the cinematic replay of your goal.
@@ -119,7 +119,7 @@ A match in Football League 27 is a penalty shootout, and you play both halves of
 
 ## Climbing the league
 
-Football League 27 is built around progression. You start in the entry league and work your way up through the tiers on the level map. Each tier has an in-game coin entry fee: pay to play, and beat your rival to double your coins. Higher tiers bring tougher opponents and bigger rewards, so manage your coins wisely as you push for the trophy.
+Football Penalty Shootout 27 is built around progression. You start in the entry league and work your way up through the tiers on the level map. Each tier has an in-game coin entry fee: pay to play, and beat your rival to double your coins. Higher tiers bring tougher opponents and bigger rewards, so manage your coins wisely as you push for the trophy.
 
 ## Pick your country and team
 
@@ -127,12 +127,12 @@ Before you step up, choose the country you want to represent and check your team
 
 ## Who is it for?
 
-Football League 27 is made for anyone who loves the tension of a penalty shootout. A match takes only a few minutes, so it is ideal for short breaks. It is fully single-player, so there is no matchmaking and no waiting for opponents: you can play against the AI whenever you like.
+Football Penalty Shootout 27 is made for anyone who loves the tension of a penalty shootout. A match takes only a few minutes, so it is ideal for short breaks. It is fully single-player, so there is no matchmaking and no waiting for opponents: you can play against the AI whenever you like.
 
-Read the [launch announcement](/blog/football-league-27) for more about the game, or [download Football League 27 on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).`,
+Read the [launch announcement](/blog/football-league-27) for more about the game, or [download Football Penalty Shootout 27 on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).`,
     faqs: [
       {
-        question: "Is Football League 27 a full football match or penalties only?",
+        question: "Is Football Penalty Shootout 27 a full football match or penalties only?",
         answer:
           "It focuses on penalty shootouts. You alternate between taking penalties as the striker and saving them as the goalkeeper, round after round, against an AI opponent.",
       },
@@ -144,7 +144,7 @@ Read the [launch announcement](/blog/football-league-27) for more about the game
       {
         question: "Can I play against friends online?",
         answer:
-          "No. Football League 27 is single-player. You play against the AI, so there is no matchmaking or waiting for opponents.",
+          "No. Football Penalty Shootout 27 is single-player. You play against the AI, so there is no matchmaking or waiting for opponents.",
       },
       {
         question: "What are coins used for?",
@@ -154,13 +154,13 @@ Read the [launch announcement](/blog/football-league-27) for more about the game
       {
         question: "Where can I download it?",
         answer:
-          "Football League 27 is available for Android on [Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).",
+          "Football Penalty Shootout 27 is available for Android on [Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).",
       },
     ],
   },
   {
     id: "village-farm-2027",
-    title: "Village Farm 2027",
+    title: "Village Farm Simulator 2027",
     genre: "Simulation",
     platform: ["Mobile"],
     status: "released",
@@ -174,7 +174,7 @@ Read the [launch announcement](/blog/football-league-27) for more about the game
     launchPost: "village-farm-2027",
     content: `## How to play
 
-Village Farm 2027 puts you in charge of a farm in a 3D village. Your day is a cycle of work: prepare the land, grow and harvest crops, care for your animals, and sell what you produce. The coins you earn go back into upgrading your farm.
+Village Farm Simulator 2027 puts you in charge of a farm in a 3D village. Your day is a cycle of work: prepare the land, grow and harvest crops, care for your animals, and sell what you produce. The coins you earn go back into upgrading your farm.
 
 - Plough your fields and sow seeds for crops such as wheat, corn and tomatoes.
 - Water your crops, wait for them to grow, then harvest them.
@@ -204,9 +204,9 @@ The farm is set in open countryside with golden wheat fields, red barns and rive
 
 ## Free to play
 
-Village Farm 2027 is free to download on Android. The game shows ads, which you can remove with a one-time No Ads purchase. An internet connection is required to play.
+Village Farm Simulator 2027 is free to download on Android. The game shows ads, which you can remove with a one-time No Ads purchase. An internet connection is required to play.
 
-Read the [launch announcement](/blog/village-farm-2027) for more, or [download Village Farm 2027 on Google Play](https://play.google.com/store/apps/details?id=com.pgh.village.farm.game2027&hl=en&gl=US).`,
+Read the [launch announcement](/blog/village-farm-2027) for more, or [download Village Farm Simulator 2027 on Google Play](https://play.google.com/store/apps/details?id=com.pgh.village.farm.game2027&hl=en&gl=US).`,
     faqs: [
       {
         question: "Which crops can I grow?",
@@ -218,7 +218,7 @@ Read the [launch announcement](/blog/village-farm-2027) for more, or [download V
       },
       {
         question: "Can I play offline?",
-        answer: "No. An internet connection is required to play Village Farm 2027.",
+        answer: "No. An internet connection is required to play Village Farm Simulator 2027.",
       },
       {
         question: "Is it free?",
