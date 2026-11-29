@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { Search, Star, Play, Calendar } from "lucide-react";
 import CTASection from "@/components/home/CTASection";
@@ -100,8 +101,7 @@ export default function GamesPage() {
                     className="group bg-brand-card border border-brand-border/40 rounded-xl overflow-hidden cursor-pointer hover:border-brand-primary/50 hover:-translate-y-1 hover:shadow-glow-sm transition-all duration-300"
                   >
                     <div className="h-44 relative overflow-hidden bg-brand-deep">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={game.image} alt={game.title} className="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300" />
+                      <Image src={game.image} alt={game.title} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px" className="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300" />
                       <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/70 to-transparent" />
                       <div className="absolute inset-0 grid-pattern opacity-10" />
                       <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
@@ -156,8 +156,7 @@ export default function GamesPage() {
                       </span>
                     </div>
                     <div className="h-44 relative overflow-hidden bg-brand-deep">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={game.image} alt={game.title} className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-300" />
+                      <Image src={game.image} alt={game.title} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px" className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-300" />
                       <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/80 to-black/30" />
                       <div className="absolute inset-0 grid-pattern opacity-10" />
                     </div>
@@ -197,8 +196,7 @@ export default function GamesPage() {
                       </span>
                     </div>
                     <div className="h-44 relative overflow-hidden bg-brand-deep">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={game.image} alt={game.title} className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-75 transition-opacity duration-300" />
+                      <Image src={game.image} alt={game.title} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px" className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-75 transition-opacity duration-300" />
                       <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/80 to-black/30" />
                       <div className="absolute inset-0 grid-pattern opacity-10" />
                     </div>

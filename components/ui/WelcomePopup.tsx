@@ -12,6 +12,8 @@ export default function WelcomePopup() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
+    // Google demotes pages that cover content with a popup on mobile.
+    if (!window.matchMedia("(min-width: 1024px)").matches) return;
     try {
       const seen = window.localStorage.getItem(STORAGE_KEY);
       if (!seen) {

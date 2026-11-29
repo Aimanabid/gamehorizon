@@ -2,10 +2,8 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import {
-  Mail, MapPin, Phone, Facebook, Instagram, Twitter, Linkedin, Youtube,
-  ChevronDown, ChevronUp, Send, CheckCircle2, Clock, X,
-} from "lucide-react";
+import { Mail, MapPin, Phone, Youtube, ChevronDown, ChevronUp, Send, CheckCircle2, Clock, X, Gamepad2, Facebook, Linkedin } from "lucide-react";
+import { FACEBOOK_URL, LINKEDIN_URL, PLAY_DEVELOPER_URL, YOUTUBE_URL } from "@/lib/site";
 import SectionTitle from "@/components/ui/SectionTitle";
 
 const contactReasons = [
@@ -262,11 +260,10 @@ export default function ContactPage() {
                 <h3 className="font-bold text-white mb-4">Follow Us</h3>
                 <div className="flex gap-2">
                   {[
-                    { icon: Facebook,  href: "https://facebook.com/playgamehorizon",  label: "Facebook" },
-                    { icon: Instagram, href: "https://instagram.com/playgamehorizon", label: "Instagram" },
-                    { icon: Twitter,   href: "https://twitter.com/playgamehorizon",   label: "Twitter" },
-                    { icon: Linkedin,  href: "https://linkedin.com/company/playgamehorizon", label: "LinkedIn" },
-                    { icon: Youtube,   href: "https://youtube.com/@playgamehorizon",  label: "YouTube" },
+                    { icon: Facebook, href: FACEBOOK_URL,       label: "Facebook" },
+                    { icon: Youtube,  href: YOUTUBE_URL,        label: "YouTube" },
+                    { icon: Linkedin, href: LINKEDIN_URL,       label: "LinkedIn" },
+                    { icon: Gamepad2, href: PLAY_DEVELOPER_URL, label: "Google Play" },
                   ].map(({ icon: Icon, href, label }) => (
                     <a
                       key={label}

@@ -56,8 +56,13 @@ const config: Config = {
         "spin-slow":     "spin 12s linear infinite",
         "gradient-shift":"gradient-shift 5s ease infinite",
         "fade-in-up":    "fade-in-up 0.7s ease-out both",
+        "rise":          "rise 0.7s ease-out both",
       },
       keyframes: {
+        rise: {
+          "from": { transform: "translateY(16px)" },
+          "to":   { transform: "translateY(0)" },
+        },
         "fade-in-up": {
           "from": { opacity: "0", transform: "translateY(16px)" },
           "to":   { opacity: "1", transform: "translateY(0)" },

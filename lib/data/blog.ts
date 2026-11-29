@@ -128,10 +128,10 @@ Dessert Crush is free to download and contains ads and in-app purchases. [Get it
   },
   {
     id: "football-league-27-penalty-guide",
-    title: "Football League 27 Penalty Guide: Score More, Save More",
+    title: "Football Penalty Shootout 27 Penalty Guide: Score More, Save More",
     excerpt:
-      "Placement, power and patience. How to take better penalties and make more saves in Football League 27.",
-    content: `A shootout in [Football League 27](/games/football-league-27) has two halves: you shoot, then you keep goal. Winning means being good enough at both. Here is how to approach each one.
+      "Placement, power and patience. How to take better penalties and make more saves in Football Penalty Shootout 27.",
+    content: `A shootout in [Football Penalty Shootout 27](/games/football-league-27) has two halves: you shoot, then you keep goal. Winning means being good enough at both. Here is how to approach each one.
 
 ## Shooting: get the swipe right
 
@@ -169,7 +169,7 @@ Each league tier has an in-game coin entry fee, and beating your rival doubles y
 
 The level map shows the stars you earned on each stage as you work towards the final. If a new stage feels too hard, take a moment to look at what went wrong: your placement, your power or the timing of your dives.
 
-Football League 27 is a single-player game for Android. [Download it on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).`,
+Football Penalty Shootout 27 is a single-player game for Android. [Download it on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).`,
     category: "Guides",
     author: "PlayGame Horizon Team",
     authorRole: "Studio",
@@ -180,17 +180,17 @@ Football League 27 is a single-player game for Android. [Download it on Google P
     coverImage: "/images/blog/football-league-27/feature-graphic.jpg",
     galleryPortrait: true,
     gallery: [
-      { src: "/images/blog/football-league-27/screenshot-1.jpg", alt: "Aiming a penalty in Football League 27 with target rings in the goal" },
-      { src: "/images/blog/football-league-27/screenshot-2.jpg", alt: "Goalkeeper diving to reach a shot in Football League 27" },
-      { src: "/images/blog/football-league-27/screenshot-4.jpg", alt: "Football League 27 level map with star ratings and a final" },
+      { src: "/images/blog/football-league-27/screenshot-1.jpg", alt: "Aiming a penalty in Football Penalty Shootout 27 with target rings in the goal" },
+      { src: "/images/blog/football-league-27/screenshot-2.jpg", alt: "Goalkeeper diving to reach a shot in Football Penalty Shootout 27" },
+      { src: "/images/blog/football-league-27/screenshot-4.jpg", alt: "Football Penalty Shootout 27 level map with star ratings and a final" },
     ],
   },
   {
     id: "village-farm-beginners-guide",
-    title: "Village Farm 2027 Beginner's Guide: Your First Days on the Farm",
+    title: "Village Farm Simulator 2027 Beginner's Guide: Your First Days on the Farm",
     excerpt:
-      "Where to go, what to do first and how to keep your farm earning. A starting guide for new Village Farm 2027 players.",
-    content: `[Village Farm 2027](/games/village-farm-2027) gives you fields to work, animals to look after and loads to move. This guide suggests an order to learn them in.
+      "Where to go, what to do first and how to keep your farm earning. A starting guide for new Village Farm Simulator 2027 players.",
+    content: `[Village Farm Simulator 2027](/games/village-farm-2027) gives you fields to work, animals to look after and loads to move. This guide suggests an order to learn them in.
 
 ## Follow the waypoint marker
 
@@ -226,7 +226,7 @@ Selling crops and produce earns coins, and coins upgrade your farm. Decide what 
 
 ## Good to know before you start
 
-The game is free to download and shows ads, which you can remove with a one-time No Ads purchase. You need an internet connection to play. [Get Village Farm 2027 on Google Play](https://play.google.com/store/apps/details?id=com.pgh.village.farm.game2027&hl=en&gl=US).`,
+The game is free to download and shows ads, which you can remove with a one-time No Ads purchase. You need an internet connection to play. [Get Village Farm Simulator 2027 on Google Play](https://play.google.com/store/apps/details?id=com.pgh.village.farm.game2027&hl=en&gl=US).`,
     category: "Guides",
     author: "PlayGame Horizon Team",
     authorRole: "Studio",
@@ -236,9 +236,9 @@ The game is free to download and shows ads, which you can remove with a one-time
     tags: ["Guide","Farming","Simulation"],
     coverImage: "/images/blog/village-farm/feature-graphic.jpg",
     gallery: [
-      { src: "/images/blog/village-farm/screenshot-8.jpg", alt: "Ploughing a field with an ox in Village Farm 2027" },
+      { src: "/images/blog/village-farm/screenshot-8.jpg", alt: "Ploughing a field with an ox in Village Farm Simulator 2027" },
       { src: "/images/blog/village-farm/screenshot-4.jpg", alt: "Hauling round hay bales on a bullock cart towards a waypoint marker" },
-      { src: "/images/blog/village-farm/screenshot-2.jpg", alt: "Milking a cow in the cattle yard in Village Farm 2027" },
+      { src: "/images/blog/village-farm/screenshot-2.jpg", alt: "Milking a cow in the cattle yard in Village Farm Simulator 2027" },
     ],
   },
   {
@@ -315,10 +315,10 @@ If you enjoy match-3 games, sweet puzzles or a relaxing dessert puzzle to unwind
   },
   {
     id: "football-league-27",
-    title: "Football League 27 Is Out Now on Google Play — Penalty Shootout Game",
+    title: "Football Penalty Shootout 27 Is Out Now on Google Play",
     excerpt:
       "Take the penalty, make the save, win the trophy. Our new football penalty shootout game is live on Google Play for Android.",
-    content: `Football League 27 is a penalty shootout game where every shot and every save decides the match. Take your kick, watch the cinematic replay, then switch sides and defend the goal as the AI strikes back. Outscore your rival and take the trophy. It is out now on Google Play for Android.
+    content: `Football Penalty Shootout 27 is a penalty shootout game where every shot and every save decides the match. Take your kick, watch the cinematic replay, then switch sides and defend the goal as the AI strikes back. Outscore your rival and take the trophy. It is out now on Google Play for Android.
 
 ## How the penalty shootout works
 
@@ -344,7 +344,7 @@ Swipe to shoot and drag to dive. Easy to learn, hard to master. One perfectly pl
 
 No matchmaking and no waiting for opponents. It is just you against the AI, round after round, whenever you want to play.
 
-If you love football penalty games, soccer shootouts and goalkeeper games, this one is for you. [Download Football League 27 on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league) and step up to the spot today.`,
+If you love football penalty games, soccer shootouts and goalkeeper games, this one is for you. [Download Football Penalty Shootout 27 on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league) and step up to the spot today.`,
     category: "Launches",
     author: "PlayGame Horizon Team",
     authorRole: "Studio",
@@ -361,30 +361,30 @@ If you love football penalty games, soccer shootouts and goalkeeper games, this 
     videoId: "vlpD_Yt_rSc",
     galleryPortrait: true,
     gallery: [
-      { src: "/images/blog/football-league-27/screenshot-1.jpg", alt: "Football League 27 penalty kick: aiming a shot at the target zones in the goal" },
-      { src: "/images/blog/football-league-27/screenshot-2.jpg", alt: "Football League 27 goalkeeper diving to save a penalty" },
-      { src: "/images/blog/football-league-27/screenshot-3.jpg", alt: "Football League 27 free kick against a wall of defenders" },
-      { src: "/images/blog/football-league-27/screenshot-4.jpg", alt: "Football League 27 level map with stars and a trophy" },
-      { src: "/images/blog/football-league-27/screenshot-5.jpg", alt: "Football League 27 goalkeeper stretching to stop the ball" },
-      { src: "/images/blog/football-league-27/screenshot-6.jpg", alt: "Football League 27 striker attempting an acrobatic kick in front of goal" },
-      { src: "/images/blog/football-league-27/screenshot-7.jpg", alt: "Football League 27 select country screen" },
-      { src: "/images/blog/football-league-27/screenshot-8.jpg", alt: "Football League 27 team lineup screen" },
+      { src: "/images/blog/football-league-27/screenshot-1.jpg", alt: "Football Penalty Shootout 27 penalty kick: aiming a shot at the target zones in the goal" },
+      { src: "/images/blog/football-league-27/screenshot-2.jpg", alt: "Football Penalty Shootout 27 goalkeeper diving to save a penalty" },
+      { src: "/images/blog/football-league-27/screenshot-3.jpg", alt: "Football Penalty Shootout 27 free kick against a wall of defenders" },
+      { src: "/images/blog/football-league-27/screenshot-4.jpg", alt: "Football Penalty Shootout 27 level map with stars and a trophy" },
+      { src: "/images/blog/football-league-27/screenshot-5.jpg", alt: "Football Penalty Shootout 27 goalkeeper stretching to stop the ball" },
+      { src: "/images/blog/football-league-27/screenshot-6.jpg", alt: "Football Penalty Shootout 27 striker attempting an acrobatic kick in front of goal" },
+      { src: "/images/blog/football-league-27/screenshot-7.jpg", alt: "Football Penalty Shootout 27 select country screen" },
+      { src: "/images/blog/football-league-27/screenshot-8.jpg", alt: "Football Penalty Shootout 27 team lineup screen" },
     ],
     faqs: [
       {
-        question: "What is Football League 27?",
+        question: "What is Football Penalty Shootout 27?",
         answer:
-          "Football League 27 is a single-player penalty shootout game for Android. You take penalties as the striker, then defend the goal as the keeper, against smart AI opponents. See the full [Football League 27 game page](/games/football-league-27) for details.",
+          "Football Penalty Shootout 27 is a single-player penalty shootout game for Android. You take penalties as the striker, then defend the goal as the keeper, against smart AI opponents. See the full [Football Penalty Shootout 27 game page](/games/football-league-27) for details.",
       },
       {
         question: "Which platforms can I play it on?",
         answer:
-          "Football League 27 is available for Android phones and tablets. [Download it on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).",
+          "Football Penalty Shootout 27 is available for Android phones and tablets. [Download it on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).",
       },
       {
         question: "Is there online multiplayer?",
         answer:
-          "No. Football League 27 is single-player. There is no matchmaking and no waiting for opponents, you play against the AI whenever you want.",
+          "No. Football Penalty Shootout 27 is single-player. There is no matchmaking and no waiting for opponents, you play against the AI whenever you want.",
       },
       {
         question: "How does progression work?",
@@ -397,7 +397,7 @@ If you love football penalty games, soccer shootouts and goalkeeper games, this 
           "Swipe to shoot, choosing your aim, power and placement. As the goalkeeper, drag to dive and make the save.",
       },
       {
-        question: "Who makes Football League 27?",
+        question: "Who makes Football Penalty Shootout 27?",
         answer:
           "It is made by PlayGame Horizon, a small game studio in Lahore, Pakistan. Learn more [about the studio](/about) or see [our other games](/games).",
       },
@@ -405,10 +405,10 @@ If you love football penalty games, soccer shootouts and goalkeeper games, this 
   },
   {
     id: "village-farm-2027",
-    title: "Village Farm 2027 Is Out Now on Google Play",
+    title: "Village Farm Simulator 2027 Is Out Now on Google Play",
     excerpt:
       "Grow crops, milk cows, drive tractors and bullock carts in our new 3D farm life game. Free to play on Android.",
-    content: `Village Farm 2027 is a 3D farm life game where you run your own village farm from sunrise to sunset. Grow crops, take care of your animals, drive tractors and bullock carts, sell your harvest and build your dream farm. It is free to download on Google Play.
+    content: `Village Farm Simulator 2027 is a 3D farm life game where you run your own village farm from sunrise to sunset. Grow crops, take care of your animals, drive tractors and bullock carts, sell your harvest and build your dream farm. It is free to download on Google Play.
 
 ## Live the farmer's life
 
@@ -435,9 +435,9 @@ Walk through golden wheat fields, red barns, rivers and open countryside in deta
 
 ## Free to play
 
-Village Farm 2027 is free to download and play. The game shows ads, and you can remove them at any time with the one-time No Ads purchase. An internet connection is required to play.
+Village Farm Simulator 2027 is free to download and play. The game shows ads, and you can remove them at any time with the one-time No Ads purchase. An internet connection is required to play.
 
-If you love farming games, farm simulators, tractor games, animal farm games or village life games, this one is for you. [Download Village Farm 2027 on Google Play](https://play.google.com/store/apps/details?id=com.pgh.village.farm.game2027&hl=en&gl=US) and start your farming adventure today!`,
+If you love farming games, farm simulators, tractor games, animal farm games or village life games, this one is for you. [Download Village Farm Simulator 2027 on Google Play](https://play.google.com/store/apps/details?id=com.pgh.village.farm.game2027&hl=en&gl=US) and start your farming adventure today!`,
     category: "Launches",
     author: "PlayGame Horizon Team",
     authorRole: "Studio",
@@ -453,35 +453,35 @@ If you love farming games, farm simulators, tractor games, animal farm games or 
     },
     gallery: [
       { src: "/images/blog/village-farm/screenshot-1.jpg", alt: "Walking through golden wheat fields past the scarecrow" },
-      { src: "/images/blog/village-farm/screenshot-2.jpg", alt: "Village Farm 2027 gameplay screenshot 2" },
-      { src: "/images/blog/village-farm/screenshot-3.jpg", alt: "Village Farm 2027 gameplay screenshot 3" },
-      { src: "/images/blog/village-farm/screenshot-4.jpg", alt: "Village Farm 2027 gameplay screenshot 4" },
-      { src: "/images/blog/village-farm/screenshot-5.jpg", alt: "Village Farm 2027 gameplay screenshot 5" },
-      { src: "/images/blog/village-farm/screenshot-6.jpg", alt: "Village Farm 2027 gameplay screenshot 6" },
-      { src: "/images/blog/village-farm/screenshot-7.jpg", alt: "Village Farm 2027 gameplay screenshot 7" },
-      { src: "/images/blog/village-farm/screenshot-8.jpg", alt: "Village Farm 2027 gameplay screenshot 8" },
-      { src: "/images/blog/village-farm/screenshot-9.jpg", alt: "Village Farm 2027 gameplay screenshot 9" },
+      { src: "/images/blog/village-farm/screenshot-2.jpg", alt: "Village Farm Simulator 2027 gameplay screenshot 2" },
+      { src: "/images/blog/village-farm/screenshot-3.jpg", alt: "Village Farm Simulator 2027 gameplay screenshot 3" },
+      { src: "/images/blog/village-farm/screenshot-4.jpg", alt: "Village Farm Simulator 2027 gameplay screenshot 4" },
+      { src: "/images/blog/village-farm/screenshot-5.jpg", alt: "Village Farm Simulator 2027 gameplay screenshot 5" },
+      { src: "/images/blog/village-farm/screenshot-6.jpg", alt: "Village Farm Simulator 2027 gameplay screenshot 6" },
+      { src: "/images/blog/village-farm/screenshot-7.jpg", alt: "Village Farm Simulator 2027 gameplay screenshot 7" },
+      { src: "/images/blog/village-farm/screenshot-8.jpg", alt: "Village Farm Simulator 2027 gameplay screenshot 8" },
+      { src: "/images/blog/village-farm/screenshot-9.jpg", alt: "Village Farm Simulator 2027 gameplay screenshot 9" },
     ],
     faqs: [
       {
-        question: "What is Village Farm 2027?",
+        question: "What is Village Farm Simulator 2027?",
         answer:
-          "Village Farm 2027 is a free 3D farm simulator for Android. You run your own village farm: plough fields, grow crops, look after animals, drive a tractor or bullock cart, and sell your harvest. See the full [Village Farm 2027 game page](/games/village-farm-2027) for details.",
+          "Village Farm Simulator 2027 is a free 3D farm simulator for Android. You run your own village farm: plough fields, grow crops, look after animals, drive a tractor or bullock cart, and sell your harvest. See the full [Village Farm Simulator 2027 game page](/games/village-farm-2027) for details.",
       },
       {
-        question: "Is Village Farm 2027 free to play?",
+        question: "Is Village Farm Simulator 2027 free to play?",
         answer:
           "Yes. It is a free farming game and costs nothing to download from [Google Play](https://play.google.com/store/apps/details?id=com.pgh.village.farm.game2027&hl=en&gl=US). The game shows ads, and you can remove them with a one-time No Ads purchase.",
       },
       {
         question: "Which platforms can I play this farming game on?",
         answer:
-          "Village Farm 2027 is a farming game for Android phones and tablets. [Download it on Google Play](https://play.google.com/store/apps/details?id=com.pgh.village.farm.game2027&hl=en&gl=US).",
+          "Village Farm Simulator 2027 is a farming game for Android phones and tablets. [Download it on Google Play](https://play.google.com/store/apps/details?id=com.pgh.village.farm.game2027&hl=en&gl=US).",
       },
       {
         question: "Do I need an internet connection to play?",
         answer:
-          "Yes, an internet connection is required to play Village Farm 2027.",
+          "Yes, an internet connection is required to play Village Farm Simulator 2027.",
       },
       {
         question: "What can I do in this farm simulator?",
@@ -489,7 +489,7 @@ If you love farming games, farm simulators, tractor games, animal farm games or 
           "Grow wheat, corn and tomatoes, milk cows, collect eggs, care for pigs, chickens and goats, carry hay bales, complete village missions and upgrade your farm. It combines crop farming, animal farm gameplay and tractor farming in one village life game.",
       },
       {
-        question: "Can I drive a tractor in Village Farm 2027?",
+        question: "Can I drive a tractor in Village Farm Simulator 2027?",
         answer:
           "Yes. You can drive a powerful red tractor as well as a classic bullock cart to haul your harvest around the farm. Browse the [screenshots](/press) to see them in action.",
       },
@@ -499,7 +499,7 @@ If you love farming games, farm simulators, tractor games, animal farm games or 
           "Use the one-time No Ads purchase inside the game. If you have trouble with a purchase, [contact us](/contact) and we will help.",
       },
       {
-        question: "Who makes Village Farm 2027?",
+        question: "Who makes Village Farm Simulator 2027?",
         answer:
           "It is made by PlayGame Horizon, a small game studio in Lahore, Pakistan. Learn more [about the studio](/about) or see [our other games](/games).",
       },
@@ -531,7 +531,7 @@ These rules shape our design decisions long before we write any code. You can re
 
 ## Our games
 
-*Updated November 2026.* Three of our games are out on Google Play for Android: [Village Farm 2027](/games/village-farm-2027), a 3D farm life game; [Football League 27](/games/football-league-27), a penalty shootout game; and [Dessert Crush](/games/dessert-crush), a match-3 puzzle. The full list is always on our [games page](/games).
+*Updated November 2026.* Three of our games are out on Google Play for Android: [Village Farm Simulator 2027](/games/village-farm-2027), a 3D farm life game; [Football Penalty Shootout 27](/games/football-league-27), a penalty shootout game; and [Dessert Crush](/games/dessert-crush), a match-3 puzzle. The full list is always on our [games page](/games).
 
 ## Why build games in Pakistan
 
@@ -599,7 +599,7 @@ Mobile-first is as much about design as code. Players often hold the phone in on
 - The game should handle interruptions gracefully, saving progress and pausing when the app goes to the background.
 - Text must be readable on small screens, and important information should never rely on color alone.
 
-A penalty shootout in [Football League 27](/games/football-league-27) takes only a few minutes for exactly this reason: it should be easy to finish a match while waiting for chai.
+A penalty shootout in [Football Penalty Shootout 27](/games/football-league-27) takes only a few minutes for exactly this reason: it should be easy to finish a match while waiting for chai.
 
 ## Plan for unreliable connections
 
@@ -642,7 +642,7 @@ Content is the hidden multiplier. One new enemy type is not just a model. It is 
 
 ## Find the core loop first
 
-Before planning features, we write down the core loop in one or two sentences: what the player does over and over, and why it is fun. For Football League 27 it is "take a penalty, then save one, and outscore your rival". For Dessert Crush it is "swap desserts to match three and clear the board".
+Before planning features, we write down the core loop in one or two sentences: what the player does over and over, and why it is fun. For Football Penalty Shootout 27 it is "take a penalty, then save one, and outscore your rival". For Dessert Crush it is "swap desserts to match three and clear the board".
 
 Then we build a rough prototype of only that loop, with placeholder art. If the loop is not fun in a grey-box prototype, more features will not save it. If it is fun, we know exactly what every other feature needs to support.
 
@@ -787,7 +787,7 @@ Third, authenticity. We know these places. We grew up with the food, the sports 
 
 ## How this shows up in our games
 
-Local flavor is not one decoration we add at the end. It shapes setting, mechanics and tone. [Village Farm 2027](/games/village-farm-2027) is the clearest example: its countryside is inspired by village life across South Asia, and alongside a red tractor you can drive a traditional bullock cart to haul your harvest.
+Local flavor is not one decoration we add at the end. It shapes setting, mechanics and tone. [Village Farm Simulator 2027](/games/village-farm-2027) is the clearest example: its countryside is inspired by village life across South Asia, and alongside a red tractor you can drive a traditional bullock cart to haul your harvest.
 
 ## Universal mechanics, local wrapping
 

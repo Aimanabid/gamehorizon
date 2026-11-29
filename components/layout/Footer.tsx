@@ -3,9 +3,12 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
-import { Facebook, Twitter, Instagram, Linkedin, Youtube, Mail, MapPin, Phone, Send, CheckCircle2 } from "lucide-react";
+import { games } from "@/lib/data/games";
+import { FACEBOOK_URL, LINKEDIN_URL, PLAY_DEVELOPER_URL, YOUTUBE_URL } from "@/lib/site";
+import { Gamepad2, Youtube, Mail, MapPin, Phone, Send, CheckCircle2, Facebook, Linkedin } from "lucide-react";
 
 const footerLinks = {
+  Games: games.map((g) => ({ label: g.title, href: `/games/${g.id}` })),
   Company: [
     { label: "About Us", href: "/about" },
     { label: "Our Services", href: "/services" },
@@ -28,11 +31,10 @@ const footerLinks = {
 };
 
 const socials = [
-  { icon: Facebook,  href: "https://facebook.com/playgamehorizon",  label: "Facebook" },
-  { icon: Instagram, href: "https://instagram.com/playgamehorizon", label: "Instagram" },
-  { icon: Twitter,   href: "https://twitter.com/playgamehorizon",   label: "Twitter" },
-  { icon: Linkedin,  href: "https://linkedin.com/company/playgamehorizon", label: "LinkedIn" },
-  { icon: Youtube,   href: "https://youtube.com/@playgamehorizon",  label: "YouTube" },
+  { icon: Facebook, href: FACEBOOK_URL,       label: "Facebook" },
+  { icon: Youtube,  href: YOUTUBE_URL,        label: "YouTube" },
+  { icon: Linkedin, href: LINKEDIN_URL,       label: "LinkedIn" },
+  { icon: Gamepad2, href: PLAY_DEVELOPER_URL, label: "Google Play" },
 ];
 
 export default function Footer() {
@@ -86,7 +88,7 @@ export default function Footer() {
         </div>
 
         {/* Top grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 mb-12">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 mb-12">
           {/* Brand column */}
           <div className="col-span-2 md:col-span-3 lg:col-span-2">
             <Link href="/" className="flex flex-col items-start gap-2 mb-4" aria-label="PlayGame Horizon home">
@@ -96,8 +98,8 @@ export default function Footer() {
               <div className="text-[11px] text-slate-500 tracking-wider">(SMC-PRIVATE) LIMITED</div>
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed mb-5 max-w-xs">
-              A Pakistan-based game development studio building thoughtful, player-first
-              experiences for mobile, PC, and web platforms.
+              PlayGame Horizon (Play Game Horizon) is a game development studio in Lahore,
+              Pakistan, building thoughtful, player-first games for mobile, PC, and web.
             </p>
 
             {/* Contact info */}

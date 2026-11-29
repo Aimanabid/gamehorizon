@@ -5,13 +5,14 @@ import SectionTitle from "@/components/ui/SectionTitle";
 import CTASection from "@/components/home/CTASection";
 import { buildMetadata } from "@/lib/seo";
 import { games } from "@/lib/data/games";
+import { PROFILE_LINKS } from "@/lib/site";
 
 export const metadata = buildMetadata({
   title: "Press Kit",
   description:
-    "Press kit for PlayGame Horizon, a Lahore-based game studio: company fact sheet, boilerplate, logos, screenshots and press contact for Village Farm 2027.",
+    "Press kit for PlayGame Horizon, a Lahore-based game studio: company fact sheet, boilerplate, logos, screenshots and press contact for Village Farm Simulator 2027.",
   path: "/press",
-  keywords: ["press kit", "Village Farm 2027 press", "PlayGame Horizon media"],
+  keywords: ["press kit", "Village Farm Simulator 2027 press", "PlayGame Horizon media"],
 });
 
 const game = games.find((g) => g.id === "village-farm-2027")!;
@@ -40,17 +41,13 @@ const boilerplate =
   "PlayGame Horizon (SMC-Private) Limited is a small, focused game development studio based in Lahore, Pakistan. Founded in 2024 and registered with the SECP, the studio builds thoughtful, player-first games for mobile, PC and web, and partners with clients who care about quality as much as it does.";
 
 const gameBlurb =
-  "Village Farm 2027 is a free-to-play 3D farming simulation for Android. Players plough fields, grow wheat, corn and tomatoes, milk cows, look after pigs, chickens and goats, drive a bullock cart or a red tractor, and sell their harvest to build their dream farm.";
+  "Village Farm Simulator 2027 is a free-to-play 3D farming simulation for Android. Players plough fields, grow wheat, corn and tomatoes, milk cows, look after pigs, chickens and goats, drive a bullock cart or a red tractor, and sell their harvest to build their dream farm.";
 
 const links = [
-  { label: "Village Farm 2027 on Google Play", href: game.storeUrl! },
+  { label: "Village Farm Simulator 2027 on Google Play", href: game.storeUrl! },
   { label: "Game page", href: `/games/${game.id}` },
   { label: "Studio blog", href: "/blog" },
-  { label: "Facebook", href: "https://facebook.com/playgamehorizon" },
-  { label: "Instagram", href: "https://instagram.com/playgamehorizon" },
-  { label: "X / Twitter", href: "https://twitter.com/playgamehorizon" },
-  { label: "LinkedIn", href: "https://linkedin.com/company/playgamehorizon" },
-  { label: "YouTube", href: "https://youtube.com/@playgamehorizon" },
+  ...PROFILE_LINKS,
 ];
 
 function FactList({ facts }: { facts: { label: string; value: string }[] }) {
@@ -80,7 +77,7 @@ export default function PressPage() {
             Press &amp; <span className="text-gradient">Media</span>
           </h1>
           <p className="max-w-3xl mx-auto text-lg text-slate-300 leading-relaxed">
-            Everything you need to write about PlayGame Horizon and Village Farm 2027: facts,
+            Everything you need to write about PlayGame Horizon and Village Farm Simulator 2027: facts,
             descriptions, logos and screenshots, free to use in coverage.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
@@ -111,7 +108,7 @@ export default function PressPage() {
               <FactList facts={studioFacts} />
             </div>
             <div className="bg-glass glow-border rounded-2xl p-8">
-              <h3 className="font-display font-bold text-xl text-white mb-4">Village Farm 2027</h3>
+              <h3 className="font-display font-bold text-xl text-white mb-4">Village Farm Simulator 2027</h3>
               <FactList facts={gameFacts} />
             </div>
           </div>
@@ -126,7 +123,7 @@ export default function PressPage() {
           <div className="mt-12 space-y-6">
             {[
               { title: "About PlayGame Horizon", text: boilerplate },
-              { title: "About Village Farm 2027", text: gameBlurb },
+              { title: "About Village Farm Simulator 2027", text: gameBlurb },
             ].map((b) => (
               <div key={b.title} className="bg-brand-card border border-brand-border/40 rounded-xl p-6">
                 <h3 className="font-bold text-white text-lg mb-2">{b.title}</h3>
@@ -184,12 +181,12 @@ export default function PressPage() {
       <section className="py-20 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-brand-primary/3 to-transparent" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionTitle label="Media" title="Village Farm 2027 " highlight="Screenshots" />
+          <SectionTitle label="Media" title="Village Farm Simulator 2027 " highlight="Screenshots" />
           <div className="mt-12">
             <div className="relative aspect-[1024/500] max-w-3xl mx-auto rounded-xl overflow-hidden border border-brand-border/40">
               <Image
                 src={`${IMG}/feature-graphic.jpg`}
-                alt="Village Farm 2027 feature graphic"
+                alt="Village Farm Simulator 2027 feature graphic"
                 fill
                 sizes="(min-width: 768px) 768px, 100vw"
                 className="object-cover"
@@ -212,11 +209,11 @@ export default function PressPage() {
                 href={src}
                 download={`village-farm-2027-screenshot-${i + 1}.jpg`}
                 className="group relative block aspect-video rounded-lg overflow-hidden border border-brand-border/40 hover:border-brand-primary/50 transition-colors"
-                aria-label={`Download Village Farm 2027 screenshot ${i + 1}`}
+                aria-label={`Download Village Farm Simulator 2027 screenshot ${i + 1}`}
               >
                 <Image
                   src={src}
-                  alt={`Village Farm 2027 gameplay screenshot ${i + 1}`}
+                  alt={`Village Farm Simulator 2027 gameplay screenshot ${i + 1}`}
                   fill
                   sizes="(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 50vw"
                   className="object-cover"
