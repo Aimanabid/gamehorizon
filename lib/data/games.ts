@@ -25,6 +25,60 @@ export interface Game {
 
 export const games: Game[] = [
   {
+    id: "block-combo-blast",
+    title: "Block Combo: Blast!",
+    genre: "Puzzle",
+    platform: ["Mobile"],
+    status: "released",
+    description: "Drop blocks, clear lines and chain combos in a relaxing block puzzle game!",
+    longDescription:
+      "Block Combo: Blast! is a colorful block puzzle game that is easy to learn and hard to put down. Drag blocks onto the 8x8 board, fill complete rows or columns to clear them and build combos for big scores. There is no timer, so you can play at your own pace. Available on Android.",
+    image: "/images/blog/block-combo/feature-graphic.jpg",
+    releaseDate: "2026-11-28",
+    trailer: "U5ZVaDwj6GA",
+    trailerLandscape: true,
+    tags: ["Puzzle", "Block Puzzle", "Casual", "Android"],
+    storeUrl: "https://play.google.com/store/apps/details?id=com.pgh.block.combo.blast",
+    launchPost: "block-combo-blast",
+    content: `## How to play
+
+- Drag the pieces onto the 8x8 board.
+- Fill a full row or column to clear it.
+- Clear multiple lines together for combo bonuses.
+- Plan ahead: pieces can't be rotated, so leave room for the next ones.
+
+The game ends only when no remaining block fits on the board.
+
+## Game modes
+
+- Classic mode: play endlessly and chase your best score.
+- Adventure mode: hundreds of levels with goals to complete.
+
+## Free to play
+
+Block Combo: Blast! is free to play and contains ads. Optional in-app purchases are available, including a one-time purchase to remove ads.
+
+Read the [launch announcement](/blog/block-combo-blast) for more, or [download Block Combo: Blast! on Google Play](https://play.google.com/store/apps/details?id=com.pgh.block.combo.blast).`,
+    faqs: [
+      {
+        question: "Is there a time limit?",
+        answer: "No. There is no timer, so you can play at your own pace.",
+      },
+      {
+        question: "Can I rotate the blocks?",
+        answer: "No. Pieces can't be rotated, so leave room for the next ones.",
+      },
+      {
+        question: "Is it free?",
+        answer: "Yes, it is free to play. It contains ads and optional in-app purchases, including a one-time purchase to remove ads.",
+      },
+      {
+        question: "Where can I download it?",
+        answer: "Block Combo: Blast! is available for Android on [Google Play](https://play.google.com/store/apps/details?id=com.pgh.block.combo.blast).",
+      },
+    ],
+  },
+  {
     id: "dessert-crush",
     title: "Dessert Crush: Match 3 Puzzle",
     genre: "Puzzle",

@@ -26,6 +26,53 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "block-combo-blast",
+    title: "Block Combo: Blast! Is Out Now on Google Play",
+    excerpt: "Drop blocks, clear lines and chain combos in our new block puzzle game for Android.",
+    content: `Block Combo: Blast! is our new block puzzle game. Drag blocks onto the 8x8 board, fill complete rows or columns to clear them, and keep clearing turn after turn to build combos. It is out now on Google Play for Android.
+
+## How to play
+
+- Drag the pieces onto the board
+- Fill a full row or column to clear it
+- Clear multiple lines together for combo bonuses
+- Plan ahead, because pieces can't be rotated
+
+## Features
+
+- Classic mode: play endlessly and chase your best score
+- Adventure mode: hundreds of levels with goals to complete
+- Combo and streak bonuses
+- Daily bonus rewards and coins to collect
+- No timer, so you can play at your own pace
+
+## Free to play
+
+The game is free to play and contains ads. Optional in-app purchases are available, including a one-time purchase to remove ads. [Download Block Combo: Blast! on Google Play](https://play.google.com/store/apps/details?id=com.pgh.block.combo.blast).`,
+    category: "Launches",
+    author: "PlayGame Horizon Team",
+    authorRole: "Studio",
+    date: "2026-11-28",
+    readTime: 2,
+    videoId: "U5ZVaDwj6GA",
+    videoLandscape: true,
+    image: "/images/blog/block-combo/feature-graphic.jpg",
+    tags: ["Launch", "Block Puzzle", "Puzzle", "Android"],
+    featured: true,
+    coverImage: "/images/blog/block-combo/feature-graphic.jpg",
+    cta: {
+      label: "Get it on Google Play",
+      href: "https://play.google.com/store/apps/details?id=com.pgh.block.combo.blast",
+    },
+    galleryPortrait: true,
+    gallery: [
+      { src: "/images/blog/block-combo/screenshot-1.jpg", alt: "Block Combo: Blast! a high score run on the 8x8 board" },
+      { src: "/images/blog/block-combo/screenshot-2.jpg", alt: "Block Combo: Blast! placing a purple piece to fill a row" },
+      { src: "/images/blog/block-combo/screenshot-3.jpg", alt: "Block Combo: Blast! dropping a square block into place" },
+      { src: "/images/blog/block-combo/screenshot-4.jpg", alt: "Block Combo: Blast! lining up a green piece to clear lines" },
+    ],
+  },
+  {
     id: "carrom-disc-pre-registration",
     title: "Carrom Disc: Pre-Registration Is Open on Google Play",
     excerpt:

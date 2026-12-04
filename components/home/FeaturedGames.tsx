@@ -37,7 +37,7 @@ function PlatformBadge({ platform }: { platform: string }) {
 }
 
 export default function FeaturedGames() {
-  const featured = games.slice(0, 4);
+  const featured = games.slice(0, 5);
   const wideFirst = featured.length % 2 === 1;
 
   return (
@@ -56,7 +56,7 @@ export default function FeaturedGames() {
           label="Our Portfolio"
           title="Featured "
           highlight="Games"
-          description="Farming, football, match-3 puzzles and carrom."
+          description="Block puzzles, match-3, football, farming and carrom."
         />
 
         <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-5">
