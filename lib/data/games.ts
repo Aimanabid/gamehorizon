@@ -26,7 +26,7 @@ export interface Game {
 export const games: Game[] = [
   {
     id: "block-combo-blast",
-    title: "Block Combo: Blast!",
+    title: "Block Combo: Blast! Color 2027",
     genre: "Puzzle",
     platform: ["Mobile"],
     status: "released",
