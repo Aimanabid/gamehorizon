@@ -443,6 +443,8 @@ If you love farming games, farm simulators, tractor games, animal farm games or 
     authorRole: "Studio",
     date: "2026-10-29",
     readTime: 3,
+    videoId: "kOSSf6gtpcw",
+    videoLandscape: true,
     image: "/images/blog/village-farm/feature-graphic.jpg",
     tags: ["Launch", "Farming", "Android"],
     featured: true,
