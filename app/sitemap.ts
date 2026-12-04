@@ -32,6 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/careers`, changeFrequency: "weekly" as const, priority: 0.7, lastModified: STATIC_PAGES_UPDATED },
     { url: `${BASE_URL}/contact`, changeFrequency: "monthly" as const, priority: 0.7, lastModified: STATIC_PAGES_UPDATED },
     { url: `${BASE_URL}/privacy`, changeFrequency: "yearly" as const, priority: 0.4, lastModified: STATIC_PAGES_UPDATED },
+    { url: `${BASE_URL}/privacy/super-cricket-premier-league`, changeFrequency: "yearly" as const, priority: 0.4, lastModified: new Date("2026-12-04") },
     { url: `${BASE_URL}/terms`, changeFrequency: "yearly" as const, priority: 0.4, lastModified: STATIC_PAGES_UPDATED },
   ];
 
