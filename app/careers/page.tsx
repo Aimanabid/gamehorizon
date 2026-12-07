@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { MapPin, Clock, Briefcase, ChevronDown, ChevronUp, ArrowRight, Users, Gamepad2 } from "lucide-react";
+import { MapPin, Briefcase, ChevronDown, ChevronUp, ArrowRight, Users, Gamepad2 } from "lucide-react";
 import SectionTitle from "@/components/ui/SectionTitle";
 import CTASection from "@/components/home/CTASection";
 import { jobs, benefits } from "@/lib/data/jobs";
@@ -44,7 +44,6 @@ function JobCard({ job }: { job: typeof jobs[0] }) {
             <div className="flex flex-wrap items-center gap-3 text-xs text-slate-400">
               <span className="flex items-center gap-1"><MapPin className="w-3 h-3" />{job.location}</span>
               {job.salary && <span className="flex items-center gap-1"><Briefcase className="w-3 h-3" />{job.salary}</span>}
-              <span className="flex items-center gap-1"><Clock className="w-3 h-3" />Posted {new Date(job.posted).toLocaleDateString("en-US", { month: "short", day: "numeric" })}</span>
             </div>
           </div>
           <div className="flex items-center gap-3 flex-shrink-0">

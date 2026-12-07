@@ -9,7 +9,6 @@ export interface Job {
   requirements: string[];
   niceToHave: string[];
   salary?: string;
-  posted: string;
 }
 
 export const jobs: Job[] = [
@@ -31,7 +30,6 @@ export const jobs: Job[] = [
     ],
     niceToHave: ["Shader work", "Multiplayer / networking", "Experience with ad / IAP SDKs"],
     salary: "Market rate",
-    posted: "2025-10-01",
   },
   {
     id: "junior-unity",
@@ -49,7 +47,6 @@ export const jobs: Job[] = [
     ],
     niceToHave: ["CS / IT degree in progress or completed", "Open source contributions"],
     salary: "Market rate",
-    posted: "2025-09-20",
   },
   {
     id: "2d-game-artist",
@@ -68,7 +65,6 @@ export const jobs: Job[] = [
     ],
     niceToHave: ["Illustration / concept art background", "UI design for games", "Pakistani / South Asian visual sensibility"],
     salary: "Market rate",
-    posted: "2025-09-10",
   },
   {
     id: "game-designer",
@@ -87,7 +83,6 @@ export const jobs: Job[] = [
     ],
     niceToHave: ["Live-ops design experience", "SQL / spreadsheets for balance", "A shipped mobile title you worked on"],
     salary: "Market rate",
-    posted: "2025-08-28",
   },
   {
     id: "qa-tester",
@@ -105,7 +100,6 @@ export const jobs: Job[] = [
     ],
     niceToHave: ["Familiarity with Jira / Linear / GitHub issues", "Basic knowledge of Unity"],
     salary: "Market rate",
-    posted: "2025-08-15",
   },
   {
     id: "internship",
@@ -122,7 +116,6 @@ export const jobs: Job[] = [
       "Able to commit to on-site hours in Lahore",
     ],
     niceToHave: ["Previous jam or hackathon experience", "Any shipped work, even small"],
-    posted: "2025-07-30",
   },
 ];
 
