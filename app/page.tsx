@@ -2,6 +2,7 @@ import { buildMetadata } from "@/lib/seo";
 import HeroSection from "@/components/home/HeroSection";
 import StatsSection from "@/components/home/StatsSection";
 import FeaturedGames from "@/components/home/FeaturedGames";
+import PlayOnline from "@/components/home/PlayOnline";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import LatestNews from "@/components/home/LatestNews";
 import CTASection from "@/components/home/CTASection";
@@ -18,6 +19,7 @@ export default function HomePage() {
       <HeroSection />
       <StatsSection />
       <FeaturedGames />
+      <PlayOnline />
       <WhyChooseUs />
       <LatestNews />
       <CTASection />

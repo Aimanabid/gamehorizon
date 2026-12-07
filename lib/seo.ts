@@ -101,7 +101,7 @@ export const siteStructuredData = {
       logo: { "@type": "ImageObject", url: `${BASE_URL}/logo-icon.png`, width: 512, height: 512 },
       description:
         "PlayGame Horizon is a game development studio in Lahore, Pakistan, making Android games and building games for clients.",
-      foundingDate: "2024",
+      foundingDate: "2026-06",
       address: {
         "@type": "PostalAddress",
         streetAddress: "Main Bazar, Old Anarkali",

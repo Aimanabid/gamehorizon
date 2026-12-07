@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { MapPin, Clock, Briefcase, ChevronDown, ChevronUp, ArrowRight, Users, Gamepad2 } from "lucide-react";
 import SectionTitle from "@/components/ui/SectionTitle";
@@ -87,12 +88,12 @@ function JobCard({ job }: { job: typeof jobs[0] }) {
               </ul>
             </div>
           </div>
-          <a
-            href={`mailto:${APPLY_EMAIL}?subject=${encodeURIComponent(`Application: ${job.title}`)}&body=${encodeURIComponent(`Hi PlayGame Horizon team,\n\nI'd like to apply for the ${job.title} role.\n\nName: \nPhone: \nCurrent location: \nPortfolio / CV link: \n\n(Please attach your CV / portfolio as well.)\n\nThanks!`)}`}
+          <Link
+            href="/contact"
             className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-gradient text-white text-sm font-bold rounded-lg hover:opacity-90 transition shadow-glow-sm"
           >
             Apply Now <ArrowRight className="w-4 h-4" />
-          </a>
+          </Link>
         </motion.div>
       )}
       </AnimatePresence>

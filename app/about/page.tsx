@@ -74,8 +74,8 @@ export default function AboutPage() {
               <div className="rounded-2xl bg-gradient-to-br from-brand-primary/20 to-brand-secondary/10 border border-brand-primary/25 p-8 h-72 flex items-center justify-center relative overflow-hidden">
                 <div className="absolute inset-0 grid-pattern opacity-20" />
                 <div className="relative text-center">
-                  <div className="font-display font-black text-7xl text-gradient mb-2">2024</div>
-                  <div className="text-slate-300 font-medium">Founded</div>
+                  <div className="font-display font-black text-7xl text-gradient mb-2">2026</div>
+                  <div className="text-slate-300 font-medium">Founded in June</div>
                 </div>
               </div>
               {[

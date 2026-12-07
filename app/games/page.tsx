@@ -6,6 +6,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { Search, Star, Play, Calendar } from "lucide-react";
 import CTASection from "@/components/home/CTASection";
+import PlayOnline from "@/components/home/PlayOnline";
 import { games, categories } from "@/lib/data/games";
 
 const statusConfig = {
@@ -226,6 +227,7 @@ export default function GamesPage() {
         </div>
       </section>
 
+      <PlayOnline />
       <CTASection />
     </div>
   );

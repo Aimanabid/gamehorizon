@@ -48,14 +48,9 @@ export const team: TeamMember[] = [
 
 export const timeline = [
   {
-    year: "2024",
+    year: "June 2026",
     title: "PlayGame Horizon Founded",
-    description: "A small team gathered in Lahore with a shared mission: build thoughtful, player-first games from Pakistan.",
-  },
-  {
-    year: "2025",
-    title: "SECP Registration",
-    description: "Officially incorporated as PlayGame Horizon (SMC-Private) Limited with the Securities and Exchange Commission of Pakistan.",
+    description: "A small team gathered in Lahore to build thoughtful, player-first games. The company is registered with the SECP as PlayGame Horizon (SMC-Private) Limited.",
   },
   {
     year: "2026",

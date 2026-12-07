@@ -21,7 +21,7 @@ const screenshots = Array.from({ length: 9 }, (_, i) => `${IMG}/screenshot-${i +
 
 const studioFacts = [
   { label: "Legal name", value: "PlayGame Horizon (SMC-Private) Limited" },
-  { label: "Founded", value: "2024" },
+  { label: "Founded", value: "June 2026" },
   { label: "Location", value: "Main Bazar, Old Anarkali, Lahore, Pakistan" },
   { label: "Registration", value: "Registered with the SECP" },
   { label: "Focus", value: "Mobile, PC and web games" },
@@ -38,7 +38,7 @@ const gameFacts = [
 ];
 
 const boilerplate =
-  "PlayGame Horizon (SMC-Private) Limited is a small, focused game development studio based in Lahore, Pakistan. Founded in 2024 and registered with the SECP, the studio builds thoughtful, player-first games for mobile, PC and web, and partners with clients who care about quality as much as it does.";
+  "PlayGame Horizon (SMC-Private) Limited is a small, focused game development studio based in Lahore, Pakistan. Founded in June 2026 and registered with the SECP, the studio builds thoughtful, player-first games for mobile, PC and web, and partners with clients who care about quality as much as it does.";
 
 const gameBlurb =
   "Village Farm Simulator 2027 is a free-to-play 3D farming simulation for Android. Players plough fields, grow wheat, corn and tomatoes, milk cows, look after pigs, chickens and goats, drive a bullock cart or a red tractor, and sell their harvest to build their dream farm.";
