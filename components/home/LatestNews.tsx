@@ -16,7 +16,7 @@ export default function LatestNews() {
         <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 mb-14">
           <SectionTitle
             label="Latest News"
-            title="Dev Insights &"
+            title="Game Guides &"
             highlight=" Updates"
             centered={false}
           />

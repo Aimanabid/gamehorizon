@@ -26,6 +26,135 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "block-puzzle-strategy-guide",
+    title: "Block Puzzle Strategy: How to Keep Your 8x8 Board Alive",
+    excerpt:
+      "Build from the edges, avoid holes and set up double clears. Practical habits for longer runs in 8x8 block puzzles.",
+    content: `Block puzzles look simple: drag a shape onto the board, fill a line, watch it clear. The difficulty is that every piece you place changes where the next one can go. These habits help you last longer in [Block Combo: Blast!](/games/block-combo-blast) and in 8x8 block puzzles generally.
+
+## Know when the game ends
+
+There is no timer, so nothing forces you to move quickly. A run ends only when none of your remaining blocks fits on the board. That means the thing to protect is space, and in particular space in useful shapes. Twenty empty squares scattered one at a time are worth far less than nine empty squares in a single 3x3 area.
+
+## Build from the edges
+
+Place pieces against the walls and corners first. A piece in the middle of an empty board splits it into awkward strips, while a piece in a corner leaves one large open region. As the board fills, keep growing your shapes outward from what is already there so that gaps stay connected.
+
+## Avoid single-square holes
+
+A lone empty square surrounded by blocks can only be filled by a tiny piece or by clearing the row or column that runs through it. Before you drop a piece, look at what it leaves behind. If a move creates a hole, check whether you can clear that line soon. If you cannot, look for another spot.
+
+## Pieces do not rotate, so plan for shapes
+
+You have to use each block the way it arrives. Keep room for the shapes that are hardest to place:
+
+- A long straight piece needs a clear run, both across and down
+- A large square needs an open block of the same size
+- Corner and zigzag shapes need an uneven edge that matches their direction
+
+A good check before every move is to ask where a long piece would go afterwards, in each direction. If the answer is nowhere, make space first.
+
+## Order matters when you have a choice
+
+Look at all the blocks you are holding before placing any of them. Often the biggest one should be placed first, while there is still room for it. Sometimes a small one should go first because it completes a line and opens the space the big one needs. Trying the order in your head costs nothing without a clock.
+
+## Set up two lines at once
+
+Clearing several lines together earns a combo bonus. A simple way to set one up is to fill two neighboring rows while leaving the same column empty in both. A vertical piece dropped into that gap clears both rows together. The same works with columns turned sideways.
+
+Do not wait too long for it. A setup that needs one exact shape is a gamble, and a half-filled board with a narrow slot can quickly become a full board. Take a single clear when space is getting tight.
+
+## Clear rows and columns, not just rows
+
+Many players think only in rows. Columns clear in exactly the same way, and a piece that finishes a row and a column in one move opens a cross of free squares. Check both directions every time you place a block.
+
+## When the board is nearly full
+
+Stop chasing points and look for any move that clears a line, even a small one. Then use the new space to break up the most crowded corner. Recovery usually takes a few careful turns rather than one big move.
+
+## Classic and Adventure
+
+Classic mode is endless, so the goal is simply to keep the board healthy. Adventure mode gives each level its own goal, so read it before your first move and spend your placements on it.
+
+Block Combo: Blast! is free to play on Android. It contains ads and offers optional in-app purchases, including a one-time purchase to remove ads. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.pgh.block.combo.blast).`,
+    category: "Guides",
+    author: "PlayGame Horizon Team",
+    authorRole: "Studio",
+    date: "2026-12-07",
+    readTime: 3,
+    image: "/images/blog/block-combo/feature-graphic.jpg",
+    tags: ["Guide","Block Puzzle","Puzzle"],
+    coverImage: "/images/blog/block-combo/feature-graphic.jpg",
+    galleryPortrait: true,
+    gallery: [
+      { src: "/images/blog/block-combo/screenshot-2.jpg", alt: "Placing a purple piece to fill a row in Block Combo: Blast!" },
+      { src: "/images/blog/block-combo/screenshot-4.jpg", alt: "Lining up a green piece to clear lines in Block Combo: Blast!" },
+    ],
+  },
+  {
+    id: "how-to-play-carrom",
+    title: "How to Play Carrom: Rules and First Shots for Beginners",
+    excerpt:
+      "The pieces, the queen and the cover, common fouls and the three shots to learn first.",
+    content: `Carrom is easy to explain and takes real practice to play well. This guide covers the rules most casual games share and the shots a new player should learn first. House rules differ from place to place, so agree on them before a friendly match.
+
+## The board and the pieces
+
+The board is square with a pocket in each corner. A standard set has nine white pieces, nine black pieces and one red queen. They start in a tight cluster in the middle, with the queen at the center. You also use a striker, which is larger and heavier than the pieces. On your turn you place it on your baseline and flick it.
+
+## How a turn works
+
+Each player or team is given one color. If you pocket one of your own pieces, you shoot again. If you pocket nothing, the turn passes. The side that clears all of its pieces first, with the queen settled, wins the board.
+
+## The queen and the cover
+
+Pocketing the queen does not make it yours. You have to cover it by pocketing one of your own pieces with your next shot. If you miss the cover, the queen returns to the center. Beginners often grab the queen at the first chance. It is usually better to wait until you have an easy piece of your own lined up to follow it.
+
+## Common fouls
+
+Pocketing the striker is the foul you will meet most. The usual penalty is returning one of your pocketed pieces to the center of the board. If you have not pocketed one yet, the penalty is normally owed until you do.
+
+## The straight shot
+
+Start here. When a piece, the striker and a pocket form a line, hit the center of the piece along that line. Slide the striker along the baseline until the line is as straight as you can make it. Practise this until you can pocket it at a gentle speed.
+
+## The cut shot
+
+Most pieces are not perfectly lined up. To send a piece off at an angle, picture the line from the pocket back through the piece. The striker should make contact on the far side of the piece from the pocket, on that line. A thinner contact sends the piece out at a wider angle and gives it less speed, so cut shots often need a little more force.
+
+## The rebound shot
+
+When your path is blocked, or a piece sits behind your baseline, bounce the striker off a side of the board. As a first estimate, the striker leaves the cushion at about the same angle it arrived. Spin, speed and the surface change this, so treat it as a starting point and adjust.
+
+## Control your power
+
+Hard shots feel satisfying, but they move many pieces at once, open chances for your opponent and make it more likely that the striker follows a piece into a pocket. Use only as much power as the shot needs.
+
+## Think one shot ahead
+
+- Clear pieces that block your own path to a pocket
+- Leave your striker's next position in mind, since you shoot again after a pocket
+- When you have no good shot, move one of your pieces closer to a pocket
+- Avoid leaving your opponent's pieces sitting at the mouth of a pocket
+
+## Practising on a phone
+
+On a touch screen you drag to aim and release to shoot, so the skills that carry over are reading angles and judging power. Our upcoming [Carrom Disc: Board Game 2027](/games/carrom-disc) includes play against the computer and levels with trick-shot challenges. It is not out yet, and you can [pre-register on Google Play](https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game).`,
+    category: "Guides",
+    author: "PlayGame Horizon Team",
+    authorRole: "Studio",
+    date: "2026-12-07",
+    readTime: 3,
+    image: "/images/blog/carrom-disc/feature-graphic.jpg",
+    tags: ["Guide","Carrom","Board Game"],
+    coverImage: "/images/blog/carrom-disc/feature-graphic.jpg",
+    galleryPortrait: true,
+    gallery: [
+      { src: "/images/blog/carrom-disc/screenshot-2.jpg", alt: "Carrom Disc mode selection: Disc Pool, Carrom and Freestyle" },
+      { src: "/images/blog/carrom-disc/screenshot-3.jpg", alt: "Carrom Disc level selection with star ratings" },
+    ],
+  },
+  {
     id: "block-combo-blast",
     title: "Block Combo: Blast! Is Out Now on Google Play",
     excerpt: "Drop blocks, clear lines and chain combos in our new block puzzle game for Android.",
@@ -553,321 +682,5 @@ If you love farming games, farm simulators, tractor games, animal farm games or 
           "It is made by PlayGame Horizon, a small game studio in Lahore, Pakistan. Learn more [about the studio](/about) or see [our other games](/games).",
       },
     ],
-  },
-  {
-    id: "introducing-playgame-horizon",
-    title: "Introducing PlayGame Horizon — Building Great Games from Lahore",
-    excerpt:
-      "A small studio with a big vision. Here's who we are, what we're working on, and why we think Pakistan is the perfect place to build thoughtful, player-first games.",
-    content: `PlayGame Horizon is a small game development studio in Old Anarkali, Lahore. We make games for mobile, PC and the web, and we take on a limited number of client projects alongside our own titles. This post is a proper hello: who we are, what we care about, and what we are working on.
-
-## Who we are
-
-PlayGame Horizon started in 2024 and is registered with the Securities and Exchange Commission of Pakistan (SECP) as PlayGame Horizon (SMC-Private) Limited. We are deliberately small. Every person on the team works directly on the games we ship, and nobody is hidden behind layers of management.
-
-Our office sits in one of the oldest and busiest neighborhoods in Lahore. Step outside and you are in the middle of the bazaar: shopkeepers calling out prices, rickshaws squeezing through lanes that were never designed for them, chai being poured from a height. That energy finds its way into our work, sometimes literally, as you will see in our games.
-
-## What "player-first" means to us
-
-Plenty of studios say they are player-first. For us it comes down to a few practical rules we try to hold ourselves to on every project:
-
-- Respect the player's time. Sessions should feel complete, whether you have two minutes or twenty.
-- Respect the player's device. Many people in Pakistan and across South Asia play on budget Android phones, so our games need to run well on them, not only on flagships.
-- Respect the player's wallet. Monetization should never block the fun. If a game shows ads, players should have a fair way to remove them.
-- Polish the basics. Responsive controls, readable text and clear feedback matter more than a long feature list.
-
-These rules shape our design decisions long before we write any code. You can read more about the technical side in our post on [why we build mobile-first](/blog/mobile-first-development).
-
-## Our games
-
-*Updated November 2026.* Three of our games are out on Google Play for Android: [Village Farm Simulator 2027](/games/village-farm-2027), a 3D farm life game; [Football Penalty Shootout 27](/games/football-league-27), a penalty shootout game; and [Dessert Crush](/games/dessert-crush), a match-3 puzzle. The full list is always on our [games page](/games).
-
-## Why build games in Pakistan
-
-Pakistan has a large, young population, strong engineering universities, and a growing community of developers and artists who already work with studios around the world. What has been missing is more studios that make original games here, with their own voice, rather than only doing outsourced work for others.
-
-We think there is real value in games that feel rooted in a place. Bazaars, chowks, cricket and mountain valleys are settings that millions of players recognize and that the rest of the world rarely sees in games. We wrote more about this in [Making Games That Feel Like Home](/blog/cultural-games).
-
-## Working with clients
-
-Alongside our own titles, we offer full-cycle game development: design, art, engineering, QA and store release, with mobile as our main focus and PC, web and VR work where it fits. We keep our client list short on purpose, so each project gets the attention it needs. If you have a game idea, take a look at our [services](/services) or [get in touch](/contact).
-
-## What this blog is for
-
-This blog is our studio journal. We will use it to share launch notes, honest lessons from production, and how we approach design and hiring. Some posts will be about our games. Others, like our guide to [scoping an indie game realistically](/blog/scoping-indie-games), are meant to be useful to anyone making games, whether you work with us or not.
-
-If you want to build games with us, our [careers page](/careers) lists open roles, and our post on [hiring game developers in Pakistan](/blog/hiring-pakistan-game-devs) explains what we look for. Thanks for reading, and welcome to PlayGame Horizon.`,
-    category: "Company News",
-    author: "PlayGame Horizon Team",
-    authorRole: "Studio",
-    date: "2025-10-01",
-    readTime: 4,
-    image: "/og-default.jpg",
-    tags: ["Studio", "Introduction", "Pakistan"],
-    featured: true,
-  },
-  {
-    id: "mobile-first-development",
-    title: "Why We Build Mobile-First at PlayGame Horizon",
-    excerpt:
-      "Mobile is where most of our players are. Here's how we approach mobile-first game development without compromising on polish.",
-    content: `For most players in Pakistan and across South Asia, the phone is the gaming device. Many of those phones are mid-range or budget Android devices with limited memory, modest GPUs and storage that is nearly full. If a game only runs well on a flagship, it quietly shuts out a big share of the people we most want to reach.
-
-That is why we build mobile-first. It does not mean "mobile only". It means mobile constraints are the starting point for design and engineering, and other platforms are added from there. Here is what that looks like in practice.
-
-## Start with a target device, not a target resolution
-
-Before a project starts, we pick a low-end reference phone that represents a real slice of our audience. The game has to run smoothly on that device, and every milestone build is tested on it, not just on whatever phone the developer happens to own.
-
-Having a concrete device changes conversations. "Can we add this effect?" becomes "What does this effect cost on the reference phone?" That question is much easier to answer honestly.
-
-## Set a performance budget early
-
-We agree on budgets at the start of a project and track them throughout:
-
-- Frame rate: a stable 30 FPS on the reference device at minimum, with 60 FPS where the game benefits from it. Stable matters more than high; players notice stutter far more than they notice a lower cap.
-- Memory: a hard ceiling on texture and audio memory, because Android will close a game that uses too much in the background.
-- Download size: smaller installs get more downloads, especially for players on limited data plans. We compress textures and audio, remove unused assets and split optional content where we can.
-- Battery and heat: a phone that gets hot in the hand is a phone that gets put down. Capping frame rate on menus and pausing heavy work when it is not needed helps a lot.
-
-## Engineering habits that keep games smooth
-
-Most of our games are built in Unity. A few habits make the biggest difference on weaker hardware:
-
-- Avoid creating garbage every frame. Frequent memory allocations trigger garbage collection, which shows up as small but noticeable hitches. We reuse objects with pooling and avoid allocating in update loops.
-- Keep draw calls low. Shared materials, texture atlases and batching keep the GPU from doing unnecessary work.
-- Use mobile-friendly texture compression and sensible texture sizes. A 4K texture on a five-inch screen is wasted memory.
-- Profile on the device. The editor on a powerful PC hides problems that are obvious on a real phone.
-
-## Design for thumbs and short sessions
-
-Mobile-first is as much about design as code. Players often hold the phone in one hand, play in short bursts, and get interrupted constantly by messages and calls.
-
-- Controls should work with one thumb where possible, with large touch targets kept away from screen edges and notches.
-- Every session should feel complete. A run, a level or a match should fit into a couple of minutes.
-- The game should handle interruptions gracefully, saving progress and pausing when the app goes to the background.
-- Text must be readable on small screens, and important information should never rely on color alone.
-
-A penalty shootout in [Football Penalty Shootout 27](/games/football-league-27) takes only a few minutes for exactly this reason: it should be easy to finish a match while waiting for chai.
-
-## Plan for unreliable connections
-
-Mobile networks can be slow or patchy, and data is not free for everyone. We keep network calls small, retry gracefully when they fail, and make sure a lost connection never wipes a player's progress. Where a game needs to be online, we tell players clearly instead of letting it fail silently.
-
-## Monetization that respects players
-
-Most mobile games are free, and ads or in-app purchases pay for development. That is fine, but how it is done matters. We avoid ads that interrupt gameplay at frustrating moments, we never hide progress behind aggressive paywalls, and when a game shows ads we offer a simple way to remove them. Players who feel respected stay longer, and they recommend the game to friends.
-
-## Polish still matters
-
-Building for modest hardware is not an excuse for a game that looks cheap. Good art direction often matters more than raw graphical power. A clear visual style, readable silhouettes, satisfying sound and responsive feedback make a game feel premium on any phone.
-
-## Then bring it to other platforms
-
-Once a game feels great on a budget phone, scaling up is the easy direction. Higher resolutions, extra effects and larger screens can be added for tablets, PC and the web. Going the other way, squeezing a PC-first game onto a budget phone, is much harder and usually ends with compromises players can feel.
-
-If you are planning a mobile game and want a team that thinks this way, take a look at our [mobile game development services](/services#mobile) or [contact us](/contact).`,
-    category: "Development",
-    author: "PlayGame Horizon Team",
-    authorRole: "Engineering",
-    date: "2025-09-15",
-    readTime: 4,
-    image: "/images/blog/football-league-27/feature-graphic.jpg",
-    tags: ["Mobile", "Development", "Design"],
-    featured: true,
-  },
-  {
-    id: "scoping-indie-games",
-    title: "Scoping an Indie Game Realistically (From Someone Who Learned the Hard Way)",
-    excerpt:
-      "The most common mistake small studios make isn't a lack of skill — it's over-scoping. Here's how we size our projects to actually ship.",
-    content: `Ask any small studio why a game never shipped, and the honest answer is rarely "we were not skilled enough". Far more often, the plan was simply too big for the team, the budget and the time available. Like most teams, our first plans were much larger than what we could realistically build. This post covers the habits we now use to size projects so they actually get finished.
-
-## Why scope grows out of control
-
-Scope creep rarely comes from one bad decision. It comes from many small, reasonable-sounding ones: one more level, a second game mode, a crafting system, online multiplayer "because players expect it". Each addition looks small on its own. Together they can double or triple the work.
-
-Content is the hidden multiplier. One new enemy type is not just a model. It is art, animation, sound, behavior code, balancing, bugs and testing across every level where it appears. Systems interact with each other, and every interaction is another place for bugs to hide.
-
-## Find the core loop first
-
-Before planning features, we write down the core loop in one or two sentences: what the player does over and over, and why it is fun. For Football Penalty Shootout 27 it is "take a penalty, then save one, and outscore your rival". For Dessert Crush it is "swap desserts to match three and clear the board".
-
-Then we build a rough prototype of only that loop, with placeholder art. If the loop is not fun in a grey-box prototype, more features will not save it. If it is fun, we know exactly what every other feature needs to support.
-
-## Build a vertical slice before full production
-
-Once the loop works, we build a vertical slice: one small part of the game at close to final quality. It includes final-style art, audio, UI and a level or two. The slice tells us how long one unit of content really takes to make, which is the single most useful number for planning.
-
-If one polished level took three weeks, a plan with 50 levels is not a plan. It is a wish. Better to discover that now than six months in.
-
-## Estimate honestly, then add a buffer
-
-Developers tend to estimate the time to make something work, not the time to make it finished. Finished includes polish, edge cases, device testing, bug fixing and store submission. We break work into small tasks, estimate each one, and then add a buffer. For new types of work we have never done before, the buffer is larger.
-
-## Keep a "must, should, could" list
-
-Every feature idea goes into one of three columns:
-
-- Must have: the game does not work or is not fun without it.
-- Should have: clearly improves the game, and we will do it if time allows.
-- Could have: nice ideas that belong in an update, a sequel or nowhere.
-
-Only the "must" column goes into the first release plan. When new ideas come up during production, and they always do, they go into the list instead of straight into the build. This keeps the team excited about ideas without derailing the schedule.
-
-## Cut early, not late
-
-Cutting a feature early costs almost nothing. Cutting it late means throwing away art, code and testing that are already done. We review scope at every milestone and ask a simple question: if we had to ship in half the remaining time, what would we keep? Whatever falls outside that answer is the first thing to cut if the schedule slips.
-
-## Watch out for the expensive features
-
-Some features are much more expensive than they look, especially for a small team:
-
-- Online multiplayer, which brings servers, cheating, latency and ongoing costs.
-- Open worlds and large amounts of handmade content.
-- Complex progression and economy systems that need constant balancing.
-- Heavy narrative with branching choices and lots of dialogue.
-- Supporting many platforms at launch instead of one.
-
-None of these are off-limits, but each one should be a deliberate decision with time set aside for it, not something added along the way.
-
-## Lock features before the finish line
-
-At a set point before launch we declare a feature freeze. After that, the team only fixes bugs, improves performance and polishes what already exists. It is tempting to keep adding things up to the last day, but the final weeks are when quality is won or lost.
-
-## Ship, then grow
-
-A small game that ships teaches you more than a big game that does not. Real players show you which parts they love and which they ignore, and updates let you build on what works. Many great games launched small and grew over time.
-
-Scoping well is not about thinking small. It is about choosing the version of your idea that your team can finish and polish. If you are planning a game and want help sizing it realistically, our team offers [full-cycle game development](/services#development), and we are always happy to [talk through a project](/contact).`,
-    category: "Development",
-    author: "PlayGame Horizon Team",
-    authorRole: "Design",
-    date: "2025-08-28",
-    readTime: 4,
-    image: "/og-default.jpg",
-    tags: ["Indie", "Production", "Scoping"],
-    featured: true,
-  },
-  {
-    id: "hiring-pakistan-game-devs",
-    title: "Hiring Game Developers in Pakistan: What We Look For",
-    excerpt:
-      "There's incredible talent in Pakistan. Here are the qualities and skills we prioritize when growing a small, focused studio team.",
-    content: `Pakistan has no shortage of talented people who want to make games. Every year, universities across the country produce strong computer science and design graduates, and many self-taught developers and artists build impressive work from home. The challenge for a small studio is not finding talent. It is finding the right fit for a team where every person's work shows up directly in the games we ship.
-
-Here is what we look for when we hire, and how you can put your best foot forward if you want to work with us.
-
-## Shipped work beats perfect CVs
-
-The single strongest signal for us is that you have finished something. It does not need to be big or commercial. A small game on Google Play, a game jam entry, a polished prototype on itch.io, or a mod you released all show the same thing: you can take an idea from start to finish, including the boring last 10% that most projects never get through.
-
-Degrees and certificates are welcome, but we will always look at your work first. Some of the best developers we meet learned mostly through building their own projects.
-
-## Strong fundamentals
-
-For programmers, we care about fundamentals more than knowing every engine feature. That means:
-
-- Solid C# and object-oriented programming, since most of our work is in Unity
-- Understanding how game loops, physics and rendering work at a basic level
-- Writing code that other people can read and change
-- Debugging patiently and methodically instead of guessing
-- Awareness of performance, especially on low-end mobile devices
-
-For artists and designers, we look for a clear eye for readability, consistency and style, plus an understanding of the technical limits of mobile games.
-
-## Ownership
-
-In a small team, there is nobody to hand problems to. We look for people who notice when something is broken and fix it or flag it, who follow a task through to the end, and who care whether the feature actually works for players, not just whether the ticket is closed.
-
-## Clear, honest communication
-
-Most problems in game production are communication problems. We value people who say "I'm stuck" early, who give realistic estimates, and who can explain their work simply. Good written English helps, since documentation, store listings and client communication are in English, but we care far more about clarity than perfect grammar.
-
-## Curiosity and the ability to learn
-
-Tools and platforms change constantly. We would rather hire someone who learns quickly and enjoys figuring things out than someone who knows one tool and does not want to move beyond it. In interviews, we often ask what you have learned recently and how you went about it.
-
-## Care for players
-
-We make [player-first games](/blog/introducing-playgame-horizon), so we look for people who play games thoughtfully and can explain why something feels good or frustrating. You do not need to be a hardcore gamer, but you should be curious about what makes games work.
-
-## How to make your application stand out
-
-- Send a portfolio link first. A short list of projects, each with a sentence about your role, is better than a long CV.
-- Show your process. Screenshots of early prototypes, sketches or a short write-up of a problem you solved tell us a lot.
-- Be specific. "I built the enemy AI and the save system" is much more useful than "I worked on a game".
-- Keep it focused. Pick your three best pieces rather than everything you have ever made.
-- Tell us why you want to work at a small studio. The work is different from a big company, and we want people who will enjoy it.
-
-## Advice for students and beginners
-
-If you are still learning, start building now. Join game jams, such as Global Game Jam, or online jams on itch.io. Make tiny games and finish them. Share your work and ask for feedback. Pakistan's game development community is growing quickly, and showing up with finished projects is the fastest way into it.
-
-## Join us
-
-We are a small team in Old Anarkali, Lahore, working on our own games and selected client projects. If this sounds like a place you would enjoy, check our [careers page](/careers) for current openings, or [get in touch](/contact) and tell us about your work.`,
-    category: "Company News",
-    author: "PlayGame Horizon Team",
-    authorRole: "People",
-    date: "2025-07-20",
-    readTime: 4,
-    image: "/og-default.jpg",
-    tags: ["Hiring", "Pakistan", "Culture"],
-  },
-  {
-    id: "cultural-games",
-    title: "Making Games That Feel Like Home",
-    excerpt:
-      "Why we lean into local flavor, from village farms to busy bazaars, rather than mimicking Western or Japanese studio aesthetics.",
-    content: `Walk through Old Anarkali in Lahore on any evening and you will find more game ideas than you could build in a lifetime. Rickshaws weaving through impossible gaps. Shopkeepers bargaining with customers who have been coming for twenty years. Kids playing cricket in a lane with a tennis ball and a taped bat. Yet when you look at the games played across Pakistan, almost none of them look or feel like this.
-
-Most games are set in American cities, European fantasy kingdoms or Japanese-inspired worlds. Those games can be wonderful, but they mean players here rarely see their own streets, food, sports and stories on screen. We think that is a missed opportunity, both creatively and commercially.
-
-## Why local flavor matters
-
-There are three reasons we lean into settings that feel like home.
-
-First, recognition. When players see something familiar, a chai stall, a truck painted in bright patterns, a crowded chowk at rush hour, they feel an instant connection. That emotional hook is hard to create any other way.
-
-Second, standing out. App stores are flooded with games that look alike. A game set in a Lahore bazaar is immediately different from the thousandth generic runner. Distinctiveness helps players remember a game and talk about it.
-
-Third, authenticity. We know these places. We grew up with the food, the sports and the rhythm of daily life here. Writing what you know produces richer, more believable worlds than imitating a style we only know from other games.
-
-## How this shows up in our games
-
-Local flavor is not one decoration we add at the end. It shapes setting, mechanics and tone. [Village Farm Simulator 2027](/games/village-farm-2027) is the clearest example: its countryside is inspired by village life across South Asia, and alongside a red tractor you can drive a traditional bullock cart to haul your harvest.
-
-## Universal mechanics, local wrapping
-
-A game set in Lahore still has to be fun for someone who has never been to Pakistan. Our approach is to keep the core mechanics universal, things like dodging, building, managing and exploring, and let the setting provide the personality.
-
-Anyone can understand "grow a crop and sell it". A player from South Asia may also recognize the bullock cart from real life. A player from somewhere else gets a setting they have not seen as often. Both can enjoy the game, for slightly different reasons.
-
-## Avoiding stereotypes
-
-Leaning into culture comes with responsibility. It is easy to reduce a place to clichés: dusty streets, sad music, the same few images the outside world already associates with Pakistan. We try to avoid that by:
-
-- Showing everyday life with warmth and humor, not as something exotic
-- Using real reference: photos, sketches and walks through the neighborhoods we depict
-- Paying attention to small details, such as signage, colors, clothing and food, that make a place feel lived-in
-- Asking people from the places we depict whether something feels right
-
-## Details that make it feel real
-
-The difference between a setting that feels authentic and one that feels like a costume usually lies in the details. Pakistani truck art, with its bold colors and patterns, is a rich visual language. Urdu signage and typography give a street instant character. Sounds, like the call of a chaiwala, the buzz of a rickshaw engine or the noise of a cricket crowd, do a lot of quiet work. We collect these details carefully and build them into art direction from the start.
-
-## A bigger opportunity
-
-Pakistan has a huge, young, mobile-first audience, and South Asia as a whole is one of the largest gaming markets in the world. Games that speak to that audience directly, in settings and humor they recognize, have room to grow. At the same time, players everywhere are curious about places they have not seen in games before.
-
-We believe the best way to build a studio with a real identity is to make the games only we can make. For us, that means games that feel like home. If you share that vision, as a player, a partner or a future teammate, we would love to [hear from you](/contact).`,
-    category: "Design",
-    author: "PlayGame Horizon Team",
-    authorRole: "Creative",
-    date: "2025-06-10",
-    readTime: 4,
-    image: "/images/blog/village-farm/feature-graphic.jpg",
-    tags: ["Design", "Culture", "Identity"],
   },
 ];

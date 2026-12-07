@@ -2,12 +2,16 @@
 
 import { motion } from "framer-motion";
 import StatCounter from "@/components/ui/StatCounter";
+import { blogPosts } from "@/lib/data/blog";
+import { games } from "@/lib/data/games";
+
+const count = (status: string) => games.filter((g) => g.status === status).length;
 
 const stats = [
-  { value: 100, suffix: "%", label: "Client Focus" },
-  { value: 3,   suffix: "",  label: "Games on Google Play" },
-  { value: 24,  suffix: "/7", label: "Dedicated Support" },
-  { value: 1,   suffix: "",  label: "Shared Vision" },
+  { value: count("released"), label: "Games on Google Play" },
+  { value: count("coming-soon"), label: "Open for Pre-registration" },
+  { value: new Set(games.map((g) => g.genre)).size, label: "Game Genres" },
+  { value: blogPosts.filter((p) => p.category === "Guides").length, label: "Player Guides" },
 ];
 
 export default function StatsSection() {
@@ -28,7 +32,6 @@ export default function StatsSection() {
             >
               <StatCounter
                 value={stat.value}
-                suffix={stat.suffix}
                 label={stat.label}
               />
             </motion.div>

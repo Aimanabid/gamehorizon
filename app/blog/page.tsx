@@ -36,8 +36,8 @@ export default function BlogPage() {
               Studio <span className="text-gradient">Journal</span>
             </h1>
             <p className="text-slate-300 text-lg max-w-2xl mx-auto">
-              Behind-the-scenes posts from PlayGame Horizon — launch notes, design thoughts,
-              and lessons we&apos;re learning as we grow.
+              Launch notes and player guides for the games
+              from PlayGame Horizon.
             </p>
           </motion.div>
         </div>

@@ -248,40 +248,6 @@ export default async function GameDetailPage({
                   </div>
                 )}
 
-                <div className="pt-6 border-t border-brand-border/40">
-                  <h3 className="font-display font-bold text-xl text-white mb-4">
-                    What makes it ours
-                  </h3>
-                  <ul className="space-y-3 text-slate-300">
-                    <li className="flex gap-3">
-                      <span className="mt-1 w-1.5 h-1.5 rounded-full bg-brand-primary flex-shrink-0" />
-                      <span>
-                        Built in Lahore by the PlayGame Horizon team &mdash; a small studio
-                        that ships deliberately, not in a rush.
-                      </span>
-                    </li>
-                    <li className="flex gap-3">
-                      <span className="mt-1 w-1.5 h-1.5 rounded-full bg-brand-primary flex-shrink-0" />
-                      <span>
-                        {game.status === "released"
-                          ? "Live now and actively supported with updates."
-                          : game.status === "in-development"
-                            ? "Currently in active development — follow us for build updates and early looks."
-                            : preRegister
-                              ? "Coming soon — pre-register on Google Play to hear when it launches."
-                              : "On the roadmap — follow us to be the first to hear when it opens for playtests."}
-                      </span>
-                    </li>
-                    <li className="flex gap-3">
-                      <span className="mt-1 w-1.5 h-1.5 rounded-full bg-brand-primary flex-shrink-0" />
-                      <span>
-                        Designed around the {game.genre.toLowerCase()} style &mdash; polished,
-                        player-first, no predatory monetisation.
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-
                 {game.storeUrl && (
                   <div className="mt-8 rounded-2xl bg-glass border border-brand-primary/20 p-6">
                     <h3 className="font-display font-bold text-xl text-white mb-2">
