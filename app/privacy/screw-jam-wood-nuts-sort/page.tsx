@@ -84,7 +84,7 @@ const POLICY_HTML = `
 <h2>Changes</h2>
 <p>The Service Provider may update this Privacy Policy from time to time. The Service Provider will notify you of material changes by posting the updated Privacy Policy with an effective date. Where required by law, the Service Provider will seek your consent to material changes before they take effect.</p>
 <p>Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at playgamehorizon@gmail.com.</p>
-<p>This privacy policy is effective as of 2026-12-08</p>
+<p>This privacy policy is effective as of 2026-12-12</p>
 
 <h2>Your Consent</h2>
 <p>Where processing is based on consent, you provide that consent by affirmatively opting in to the relevant feature or action. You may withdraw consent at any time without affecting processing carried out before withdrawal. Processing based on other lawful bases is carried out as described above.</p>
