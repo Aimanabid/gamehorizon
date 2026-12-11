@@ -10,7 +10,7 @@ import CTASection from "@/components/home/CTASection";
 export const metadata = buildMetadata({
   title: "Mobile Game Studio in Lahore, Pakistan",
   description:
-    "PlayGame Horizon is a Lahore game studio behind Dessert Crush, Football Penalty Shootout 27 and Village Farm Simulator 2027 for Android.",
+    "PlayGame Horizon is a Lahore game studio behind Dessert Crush, Football Strike: Soccer League and Village Farm Simulator 2027 for Android.",
 });
 
 export default function HomePage() {

@@ -55,7 +55,7 @@ export const timeline = [
   {
     year: "2026",
     title: "First Games on Google Play",
-    description: "Village Farm Simulator 2027, Football Penalty Shootout 27 and Dessert Crush launch on Android.",
+    description: "Village Farm Simulator 2027, Football Strike: Soccer League and Dessert Crush launch on Android.",
   },
   {
     year: "Future",

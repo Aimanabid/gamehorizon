@@ -9,7 +9,7 @@ const count = (status: string) => games.filter((g) => g.status === status).lengt
 
 const stats = [
   { value: count("released"), label: "Games on Google Play" },
-  { value: count("coming-soon"), label: "Open for Pre-registration" },
+  { value: games.filter((g) => g.trailer).length, label: "Gameplay Trailers" },
   { value: new Set(games.map((g) => g.genre)).size, label: "Game Genres" },
   { value: blogPosts.filter((p) => p.category === "Guides").length, label: "Player Guides" },
 ];

@@ -26,6 +26,71 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "carrom-disc",
+    title: "Carrom Disc: Board Game 2027 Is Out Now on Google Play",
+    excerpt:
+      "Aim, flick and pocket. Our carrom board game for Android is live, with play against the computer, local two-player and trick-shot levels.",
+    content: `[Carrom Disc: Board Game 2027](/games/carrom-disc) is out now on Google Play. It brings the tabletop game of carrom to your Android phone: drag to aim, release to shoot and send your pieces into the corner pockets.
+
+## Ways to play
+
+- Play against the computer at your own pace
+- Play local two-player on one device, passing the phone between turns
+- Work through levels with up to three stars each, including trick-shot challenges
+
+## What is in the game
+
+- Three game modes: Disc Pool, Carrom and Freestyle
+- Strikers to collect and upgrade, plus pucks and board themes
+- Traditional rules, including covering the queen, fouls and penalties
+- Simple drag-to-aim, release-to-shoot controls
+
+## New to carrom?
+
+Our [beginner's guide to carrom](/blog/how-to-play-carrom) covers the rules, the queen and the first shots to learn.
+
+## Free to download
+
+Carrom Disc is free to download and is rated Everyone. It contains ads. [Download Carrom Disc on Google Play](https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game).`,
+    category: "Launches",
+    author: "PlayGame Horizon Team",
+    authorRole: "Studio",
+    date: "2026-12-11",
+    readTime: 2,
+    videoId: "WPPZVkL7RZI",
+    videoLandscape: true,
+    image: "/images/blog/carrom-disc/feature-graphic.jpg",
+    tags: ["Launch", "Carrom", "Board Game", "Android"],
+    featured: true,
+    coverImage: "/images/blog/carrom-disc/feature-graphic.jpg",
+    cta: {
+      label: "Get it on Google Play",
+      href: "https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game",
+    },
+    galleryPortrait: true,
+    gallery: [
+      { src: "/images/blog/carrom-disc/screenshot-1.jpg", alt: "Carrom Disc menu: play vs computer, play local or play levels" },
+      { src: "/images/blog/carrom-disc/screenshot-2.jpg", alt: "Carrom Disc mode selection: Disc Pool, Carrom and Freestyle" },
+      { src: "/images/blog/carrom-disc/screenshot-3.jpg", alt: "Carrom Disc level selection with star ratings" },
+      { src: "/images/blog/carrom-disc/screenshot-4.jpg", alt: "A collection of striker designs in Carrom Disc" },
+      { src: "/images/blog/carrom-disc/screenshot-5.jpg", alt: "Carrom Disc striker upgrade screen" },
+    ],
+    faqs: [
+      {
+        question: "What is Carrom Disc: Board Game 2027?",
+        answer: "It is a carrom board game for Android. See the full [Carrom Disc game page](/games/carrom-disc) for details.",
+      },
+      {
+        question: "Is it free?",
+        answer: "It is free to download from [Google Play](https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game) and contains ads.",
+      },
+      {
+        question: "Who makes Carrom Disc?",
+        answer: "It is made by PlayGame Horizon, a small game studio in Lahore, Pakistan. Learn more [about the studio](/about) or see [our other games](/games).",
+      },
+    ],
+  },
+  {
     id: "block-puzzle-strategy-guide",
     title: "Block Puzzle Strategy: How to Keep Your 8x8 Board Alive",
     excerpt:
@@ -139,7 +204,7 @@ Hard shots feel satisfying, but they move many pieces at once, open chances for 
 
 ## Practising on a phone
 
-On a touch screen you drag to aim and release to shoot, so the skills that carry over are reading angles and judging power. Our upcoming [Carrom Disc: Board Game 2027](/games/carrom-disc) includes play against the computer and levels with trick-shot challenges. It is not out yet, and you can [pre-register on Google Play](https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game).`,
+On a touch screen you drag to aim and release to shoot, so the skills that carry over are reading angles and judging power. Our [Carrom Disc: Board Game 2027](/games/carrom-disc) includes play against the computer and levels with trick-shot challenges, and it is [out now on Google Play](https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game).`,
     category: "Guides",
     author: "PlayGame Horizon Team",
     authorRole: "Studio",
@@ -206,7 +271,9 @@ The game is free to play and contains ads. Optional in-app purchases are availab
     title: "Carrom Disc: Pre-Registration Is Open on Google Play",
     excerpt:
       "Our carrom board game for Android is on the way. Here is what is in it, plus a quick refresher on how carrom is played.",
-    content: `Our next game is [Carrom Disc: Board Game 2027](/games/carrom-disc), a carrom board for your Android phone. It is not out yet, but pre-registration is open.
+    content: `Update: Carrom Disc is now out. Read the [launch announcement](/blog/carrom-disc) or [get it on Google Play](https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game).
+
+Our next game is [Carrom Disc: Board Game 2027](/games/carrom-disc), a carrom board for your Android phone. It is not out yet, but pre-registration is open.
 
 ## A quick refresher on carrom
 
@@ -233,7 +300,7 @@ The queen is the interesting part. Pocketing it is not enough: you also have to 
     image: "/images/blog/carrom-disc/feature-graphic.jpg",
     tags: ["Carrom", "Board Game", "Pre-registration", "Android"],
     coverImage: "/images/blog/carrom-disc/feature-graphic.jpg",
-    cta: { label: "Pre-register on Google Play", href: "https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game" },
+    cta: { label: "Get it on Google Play", href: "https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game" },
     galleryPortrait: true,
     gallery: [
       { src: "/images/blog/carrom-disc/screenshot-1.jpg", alt: "Carrom Disc menu: play vs computer, play local or play levels" },
@@ -304,10 +371,10 @@ Dessert Crush is free to download and contains ads and in-app purchases. [Get it
   },
   {
     id: "football-league-27-penalty-guide",
-    title: "Football Penalty Shootout 27 Penalty Guide: Score More, Save More",
+    title: "Football Strike: Soccer League Penalty Guide: Score More, Save More",
     excerpt:
-      "Placement, power and patience. How to take better penalties and make more saves in Football Penalty Shootout 27.",
-    content: `A shootout in [Football Penalty Shootout 27](/games/football-league-27) has two halves: you shoot, then you keep goal. Winning means being good enough at both. Here is how to approach each one.
+      "Placement, power and patience. How to take better penalties and make more saves in Football Strike: Soccer League.",
+    content: `A shootout in [Football Strike: Soccer League](/games/football-league-27) has two halves: you shoot, then you keep goal. Winning means being good enough at both. Here is how to approach each one.
 
 ## Shooting: get the swipe right
 
@@ -345,7 +412,7 @@ Each league tier has an in-game coin entry fee, and beating your rival doubles y
 
 The level map shows the stars you earned on each stage as you work towards the final. If a new stage feels too hard, take a moment to look at what went wrong: your placement, your power or the timing of your dives.
 
-Football Penalty Shootout 27 is a single-player game for Android. [Download it on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).`,
+Football Strike: Soccer League is a single-player game for Android. [Download it on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).`,
     category: "Guides",
     author: "PlayGame Horizon Team",
     authorRole: "Studio",
@@ -356,9 +423,9 @@ Football Penalty Shootout 27 is a single-player game for Android. [Download it o
     coverImage: "/images/blog/football-league-27/feature-graphic.jpg",
     galleryPortrait: true,
     gallery: [
-      { src: "/images/blog/football-league-27/screenshot-1.jpg", alt: "Aiming a penalty in Football Penalty Shootout 27 with target rings in the goal" },
-      { src: "/images/blog/football-league-27/screenshot-2.jpg", alt: "Goalkeeper diving to reach a shot in Football Penalty Shootout 27" },
-      { src: "/images/blog/football-league-27/screenshot-4.jpg", alt: "Football Penalty Shootout 27 level map with star ratings and a final" },
+      { src: "/images/blog/football-league-27/screenshot-1.jpg", alt: "Aiming a penalty in Football Strike: Soccer League with target rings in the goal" },
+      { src: "/images/blog/football-league-27/screenshot-2.jpg", alt: "Goalkeeper diving to reach a shot in Football Strike: Soccer League" },
+      { src: "/images/blog/football-league-27/screenshot-4.jpg", alt: "Football Strike: Soccer League level map with star ratings and a final" },
     ],
   },
   {
@@ -491,10 +558,12 @@ If you enjoy match-3 games, sweet puzzles or a relaxing dessert puzzle to unwind
   },
   {
     id: "football-league-27",
-    title: "Football Penalty Shootout 27 Is Out Now on Google Play",
+    title: "Football Strike: Soccer League Is Out Now on Google Play",
     excerpt:
       "Take the penalty, make the save, win the trophy. Our new football penalty shootout game is live on Google Play for Android.",
-    content: `Football Penalty Shootout 27 is a penalty shootout game where every shot and every save decides the match. Take your kick, watch the cinematic replay, then switch sides and defend the goal as the AI strikes back. Outscore your rival and take the trophy. It is out now on Google Play for Android.
+    content: `Update: this game launched as Football Penalty Shootout 27 and is now called Football Strike: Soccer League. It now also includes free kick challenges. See the [game page](/games/football-league-27) for the latest details.
+
+Football Strike: Soccer League is a football game where every shot and every save decides the match. Take your kick, watch the cinematic replay, then switch sides and defend the goal as the AI strikes back. Outscore your rival and take the trophy. It is out now on Google Play for Android.
 
 ## How the penalty shootout works
 
@@ -520,7 +589,7 @@ Swipe to shoot and drag to dive. Easy to learn, hard to master. One perfectly pl
 
 No matchmaking and no waiting for opponents. It is just you against the AI, round after round, whenever you want to play.
 
-If you love football penalty games, soccer shootouts and goalkeeper games, this one is for you. [Download Football Penalty Shootout 27 on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league) and step up to the spot today.`,
+If you love football penalty games, soccer shootouts and goalkeeper games, this one is for you. [Download Football Strike: Soccer League on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league) and step up to the spot today.`,
     category: "Launches",
     author: "PlayGame Horizon Team",
     authorRole: "Studio",
@@ -537,30 +606,30 @@ If you love football penalty games, soccer shootouts and goalkeeper games, this 
     videoId: "vlpD_Yt_rSc",
     galleryPortrait: true,
     gallery: [
-      { src: "/images/blog/football-league-27/screenshot-1.jpg", alt: "Football Penalty Shootout 27 penalty kick: aiming a shot at the target zones in the goal" },
-      { src: "/images/blog/football-league-27/screenshot-2.jpg", alt: "Football Penalty Shootout 27 goalkeeper diving to save a penalty" },
-      { src: "/images/blog/football-league-27/screenshot-3.jpg", alt: "Football Penalty Shootout 27 free kick against a wall of defenders" },
-      { src: "/images/blog/football-league-27/screenshot-4.jpg", alt: "Football Penalty Shootout 27 level map with stars and a trophy" },
-      { src: "/images/blog/football-league-27/screenshot-5.jpg", alt: "Football Penalty Shootout 27 goalkeeper stretching to stop the ball" },
-      { src: "/images/blog/football-league-27/screenshot-6.jpg", alt: "Football Penalty Shootout 27 striker attempting an acrobatic kick in front of goal" },
-      { src: "/images/blog/football-league-27/screenshot-7.jpg", alt: "Football Penalty Shootout 27 select country screen" },
-      { src: "/images/blog/football-league-27/screenshot-8.jpg", alt: "Football Penalty Shootout 27 team lineup screen" },
+      { src: "/images/blog/football-league-27/screenshot-1.jpg", alt: "Football Strike: Soccer League penalty kick: aiming a shot at the target zones in the goal" },
+      { src: "/images/blog/football-league-27/screenshot-2.jpg", alt: "Football Strike: Soccer League goalkeeper diving to save a penalty" },
+      { src: "/images/blog/football-league-27/screenshot-3.jpg", alt: "Football Strike: Soccer League free kick against a wall of defenders" },
+      { src: "/images/blog/football-league-27/screenshot-4.jpg", alt: "Football Strike: Soccer League level map with stars and a trophy" },
+      { src: "/images/blog/football-league-27/screenshot-5.jpg", alt: "Football Strike: Soccer League goalkeeper stretching to stop the ball" },
+      { src: "/images/blog/football-league-27/screenshot-6.jpg", alt: "Football Strike: Soccer League striker attempting an acrobatic kick in front of goal" },
+      { src: "/images/blog/football-league-27/screenshot-7.jpg", alt: "Football Strike: Soccer League select country screen" },
+      { src: "/images/blog/football-league-27/screenshot-8.jpg", alt: "Football Strike: Soccer League team lineup screen" },
     ],
     faqs: [
       {
-        question: "What is Football Penalty Shootout 27?",
+        question: "What is Football Strike: Soccer League?",
         answer:
-          "Football Penalty Shootout 27 is a single-player penalty shootout game for Android. You take penalties as the striker, then defend the goal as the keeper, against smart AI opponents. See the full [Football Penalty Shootout 27 game page](/games/football-league-27) for details.",
+          "Football Strike: Soccer League is a single-player penalty shootout game for Android. You take penalties as the striker, then defend the goal as the keeper, against smart AI opponents. See the full [Football Strike: Soccer League game page](/games/football-league-27) for details.",
       },
       {
         question: "Which platforms can I play it on?",
         answer:
-          "Football Penalty Shootout 27 is available for Android phones and tablets. [Download it on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).",
+          "Football Strike: Soccer League is available for Android phones and tablets. [Download it on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).",
       },
       {
         question: "Is there online multiplayer?",
         answer:
-          "No. Football Penalty Shootout 27 is single-player. There is no matchmaking and no waiting for opponents, you play against the AI whenever you want.",
+          "No. Football Strike: Soccer League is single-player. There is no matchmaking and no waiting for opponents, you play against the AI whenever you want.",
       },
       {
         question: "How does progression work?",
@@ -573,7 +642,7 @@ If you love football penalty games, soccer shootouts and goalkeeper games, this 
           "Swipe to shoot, choosing your aim, power and placement. As the goalkeeper, drag to dive and make the save.",
       },
       {
-        question: "Who makes Football Penalty Shootout 27?",
+        question: "Who makes Football Strike: Soccer League?",
         answer:
           "It is made by PlayGame Horizon, a small game studio in Lahore, Pakistan. Learn more [about the studio](/about) or see [our other games](/games).",
       },

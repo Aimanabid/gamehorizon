@@ -142,29 +142,33 @@ Read the [launch announcement](/blog/dessert-crush) for more, or [download Desse
   },
   {
     id: "football-league-27",
-    title: "Football Penalty Shootout 27",
+    title: "Football Strike: Soccer League",
     genre: "Sports",
     platform: ["Mobile"],
     status: "released",
-    description: "Penalty shootouts vs smart AI — climb levels, win tournaments, earn coins!",
+    description: "Score goals, master free kicks, make stunning saves and win football matches.",
     longDescription:
-      "Step up to the spot in Football Penalty Shootout 27, the penalty shootout game where every shot and every save decides the match. Take your kick, watch the cinematic replay, then switch sides and defend the goal as the AI strikes back. Climb the league tiers, earn coins and take the trophy. Available on Android.",
+      "Football Strike: Soccer League puts you on both sides of the goal. Swipe to shoot, master free kicks and watch cinematic replays of your goals, then switch to goalkeeper and dive to make the save. Beat AI rivals, earn virtual coins and climb from the entry league to the top division. Available on Android.",
     image: "/images/blog/football-league-27/feature-graphic.jpg",
     releaseDate: "2026-11-14",
     trailer: "vlpD_Yt_rSc",
-    tags: ["Sports", "Football", "Penalty Shootout", "Android"],
+    tags: ["Sports", "Football", "Free Kicks", "Goalkeeper", "Android"],
     storeUrl: "https://play.google.com/store/apps/details?id=com.Pgh.Football.league",
     launchPost: "football-league-27",
     content: `## How to play
 
-A match in Football Penalty Shootout 27 is a penalty shootout, and you play both halves of it. Each round you take a turn as the striker, then swap gloves and stand in goal while the AI takes its shot. The player with more goals at the end of the shootout wins the match.
+In Football Strike: Soccer League you play both sides of the goal against an AI rival. Take your shot as the striker, then swap gloves and stand in goal while the AI strikes back. Score more than your rival to win the match.
 
-- As the striker, swipe to shoot. The direction, length and speed of your swipe decide where the ball goes and how hard it is struck.
+- As the striker, swipe to shoot. Your swipe controls the aim and power of the shot.
 - After a good strike, enjoy the cinematic replay of your goal.
-- As the goalkeeper, drag to dive. Pick a side, time your dive and stretch for the ball.
-- Outscore the AI over the shootout to win the match and move on.
+- As the goalkeeper, drag to dive. React to the shot and stretch for the save.
+- Win the match and move on to the next challenge.
 
-## Tips for scoring more penalties
+## Free kicks
+
+Free kick challenges test your accuracy and timing. Choose your placement, find a way past the goalkeeper and make every chance count.
+
+## Tips for scoring more goals
 
 - Aim for the corners. Shots placed close to the posts are much harder for the keeper to reach than shots down the middle.
 - Do not always go for maximum power. A fast shot that misses the target scores nothing, so accuracy comes first.
@@ -173,7 +177,7 @@ A match in Football Penalty Shootout 27 is a penalty shootout, and you play both
 
 ## Climbing the league
 
-Football Penalty Shootout 27 is built around progression. You start in the entry league and work your way up through the tiers on the level map. Each tier has an in-game coin entry fee: pay to play, and beat your rival to double your coins. Higher tiers bring tougher opponents and bigger rewards, so manage your coins wisely as you push for the trophy.
+Football Strike: Soccer League is built around progression. You start in the entry league and work your way toward the top division. Each tier has an in-game coin entry fee: pay to play, and beat your rival to double your coins. Higher tiers bring tougher opponents and bigger rewards, so manage your coins wisely as you climb. All coins are virtual and have no real-world value.
 
 ## Pick your country and team
 
@@ -181,14 +185,22 @@ Before you step up, choose the country you want to represent and check your team
 
 ## Who is it for?
 
-Football Penalty Shootout 27 is made for anyone who loves the tension of a penalty shootout. A match takes only a few minutes, so it is ideal for short breaks. It is fully single-player, so there is no matchmaking and no waiting for opponents: you can play against the AI whenever you like.
+Football Strike: Soccer League is made for football fans who enjoy shooting, free kicks and goalkeeping. A match takes only a few minutes, so it is ideal for short breaks. It is fully single-player, so there is no matchmaking and no waiting for opponents: you can play against the AI whenever you like.
 
-Read the [launch announcement](/blog/football-league-27) for more about the game, or [download Football Penalty Shootout 27 on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).`,
+## Good to know
+
+An internet connection is required. The game contains ads and optional in-app purchases.
+
+Read the [launch announcement](/blog/football-league-27) for more about the game, or [download Football Strike: Soccer League on Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).`,
     faqs: [
       {
-        question: "Is Football Penalty Shootout 27 a full football match or penalties only?",
+        question: "What do I do in Football Strike: Soccer League?",
         answer:
-          "It focuses on penalty shootouts. You alternate between taking penalties as the striker and saving them as the goalkeeper, round after round, against an AI opponent.",
+          "You score goals as the striker, take on free kick challenges and make saves as the goalkeeper, against an AI opponent, while climbing through the leagues.",
+      },
+      {
+        question: "Do I need an internet connection?",
+        answer: "Yes. An internet connection is required to play.",
       },
       {
         question: "How do I score more often?",
@@ -198,7 +210,7 @@ Read the [launch announcement](/blog/football-league-27) for more about the game
       {
         question: "Can I play against friends online?",
         answer:
-          "No. Football Penalty Shootout 27 is single-player. You play against the AI, so there is no matchmaking or waiting for opponents.",
+          "No. Football Strike: Soccer League is single-player. You play against the AI, so there is no matchmaking or waiting for opponents.",
       },
       {
         question: "What are coins used for?",
@@ -208,7 +220,7 @@ Read the [launch announcement](/blog/football-league-27) for more about the game
       {
         question: "Where can I download it?",
         answer:
-          "Football Penalty Shootout 27 is available for Android on [Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).",
+          "Football Strike: Soccer League is available for Android on [Google Play](https://play.google.com/store/apps/details?id=com.Pgh.Football.league).",
       },
     ],
   },
@@ -288,14 +300,17 @@ Read the [launch announcement](/blog/village-farm-2027) for more, or [download V
     title: "Carrom Disc: Board Game 2027",
     genre: "Board",
     platform: ["Mobile"],
-    status: "coming-soon",
-    description: "The classic carrom board on your phone. Pre-registration is open on Google Play.",
+    status: "released",
+    description: "The classic carrom board on your phone. Out now on Google Play.",
     longDescription:
-      "Carrom Disc: Board Game 2027 brings the tabletop game of carrom to Android. Drag to aim, release to shoot and send your pieces into the corner pockets. It is not released yet, and you can pre-register on Google Play.",
+      "Carrom Disc: Board Game 2027 brings the tabletop game of carrom to Android. Drag to aim, release to shoot and send your pieces into the corner pockets. Play against the computer, with a friend on one device or through levels of trick-shot challenges.",
     image: "/images/blog/carrom-disc/feature-graphic.jpg",
+    releaseDate: "2026-12-11",
+    trailer: "WPPZVkL7RZI",
+    trailerLandscape: true,
     tags: ["Board", "Carrom", "Casual", "Android"],
     storeUrl: "https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game",
-    launchPost: "carrom-disc-pre-registration",
+    launchPost: "carrom-disc",
     content: `## Ways to play
 
 - Play against the computer and practise at your own pace.
@@ -310,11 +325,15 @@ You can choose between three game modes: Disc Pool, Carrom and Freestyle. There 
 
 Drag to aim and release to shoot. The rules follow the traditional game, including covering the queen, fouls and penalties.
 
-Read the [pre-registration announcement](/blog/carrom-disc-pre-registration) for a quick refresher on carrom, or [pre-register on Google Play](https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game).`,
+## Free to download
+
+Carrom Disc is free to download on Android. It is rated Everyone and contains ads.
+
+New to carrom? Read our [beginner's guide to carrom](/blog/how-to-play-carrom), see the [launch announcement](/blog/carrom-disc), or [download Carrom Disc on Google Play](https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game).`,
     faqs: [
       {
         question: "Is Carrom Disc out yet?",
-        answer: "Not yet. You can [pre-register on Google Play](https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game) to be told when it launches.",
+        answer: "Yes. It is out now for Android on [Google Play](https://play.google.com/store/apps/details?id=com.pgh.carom.disc.board.game).",
       },
       {
         question: "Can two people play on one phone?",
@@ -322,7 +341,7 @@ Read the [pre-registration announcement](/blog/carrom-disc-pre-registration) for
       },
       {
         question: "Will it have ads?",
-        answer: "The Google Play listing states that the game contains ads.",
+        answer: "Yes. The game is free to download and contains ads.",
       },
     ],
   },
