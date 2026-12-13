@@ -38,7 +38,7 @@ const POLICY_HTML = `
 <p>You can control advertising in these ways:</p>
 <ul>
   <li>Reset or delete your advertising ID in your Android device settings, under Privacy, then Ads. The exact location depends on your device.</li>
-  <li>If you gave consent in the Application and want to change it, clear the Application's data in your Android device settings. You will be asked again where consent is required. Clearing the data also erases game progress stored on your device.</li>
+  <li>Where consent is required, such as in the European Economic Area, the United Kingdom and Switzerland, you can change your choice or withdraw your consent at any time with the Ad Privacy button in the Application's main menu.</li>
   <li>Buying the option to remove ads reduces the ads shown to you. Ads that you choose to watch for a reward may still be available.</li>
 </ul>
 
